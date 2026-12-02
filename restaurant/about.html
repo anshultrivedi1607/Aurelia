@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — Aurelia Fine Dining</title>
+  <meta name="description" content="The story behind Aurelia — our philosophy, master chefs, heritage, and the passion that drives every dish we serve.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="css/design-system.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+<div id="page-loader"><div class="loader-logo">Aurelia</div><div class="loader-bar-track"><div class="loader-bar"></div></div></div>
+<div class="scroll-progress"></div>
+<div class="mouse-glow" aria-hidden="true"></div>
+
+<header id="navbar" class="navbar transparent">
+  <nav class="container nav-inner">
+    <a href="index.html" class="nav-logo"><div class="nav-logo-mark">A</div><div class="nav-logo-text">Aurelia <span>Fine Dining</span></div></a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="about.html" class="nav-link active" aria-current="page">About</a></li>
+      <li><a href="menu.html" class="nav-link">Menu</a></li>
+      <li><a href="reservation.html" class="nav-link">Reserve</a></li>
+      <li><a href="offers.html" class="nav-link">Offers</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="nav-cart-btn ripple-container" aria-label="Open cart">🛒<span class="cart-count" style="display:none">0</span></button>
+      <a href="reservation.html" class="btn btn--primary btn--sm hide-mobile">Book a Table</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation"><span class="hamburger-line"></span><span class="hamburger-line"></span><span class="hamburger-line"></span></button>
+    </div>
+  </nav>
+</header>
+<nav id="mobile-nav" class="mobile-nav">
+  <a href="index.html" class="mobile-nav-link">Home <span>→</span></a>
+  <a href="about.html" class="mobile-nav-link">About <span>→</span></a>
+  <a href="menu.html" class="mobile-nav-link">Menu <span>→</span></a>
+  <a href="reservation.html" class="mobile-nav-link">Reserve <span>→</span></a>
+</nav>
+
+<main>
+<!-- ABOUT HERO: -->
+<section class="about-hero" aria-label="About Aurelia">
+  <div class="about-hero-text">
+    <div class="section-label mb-6 reveal">Est. 1998 · New York City</div>
+    <h1 class="text-5xl mb-6 reveal delay-100">
+      A Legacy Built on<br>
+      <span class="gradient-text display-text">Flavour &amp; Heart</span>
+    </h1>
+    <p class="text-secondary text-lg reveal delay-200" style="max-width:52ch;line-height:1.85;margin-bottom:var(--sp-8)">
+      Aurelia was born from a simple belief: that extraordinary food, prepared 
+      with integrity and served with warmth, can transform an evening into a 
+      memory that lasts a lifetime. For over 25 years, that belief has guided 
+      every decision we make.
+    </p>
+    <div class="reveal delay-300">
+      <a href="reservation.html" class="btn btn--primary btn--lg ripple-container">Reserve Your Evening →</a>
+    </div>
+  </div>
+  <div class="about-hero-image reveal-right">
+    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=900&q=85" 
+         alt="Aurelia restaurant — warm candlelit interior with elegant table settings" 
+         loading="eager">
+    <div style="position:absolute;bottom:var(--sp-6);left:var(--sp-6);background:var(--surface-glass);backdrop-filter:blur(16px);border:1px solid var(--border-light);border-radius:var(--radius-lg);padding:var(--sp-4) var(--sp-5)">
+      <div class="text-gold fw-700 font-ui text-xs" style="text-transform:uppercase;letter-spacing:0.12em">Open Since</div>
+      <div class="text-cream fw-800 font-heading text-3xl" style="line-height:1">1998</div>
+    </div>
+  </div>
+</section>
+
+<!-- PHILOSOPHY -->
+<section class="section-pad" aria-label="Our philosophy">
+  <div class="container">
+    <div class="experience-grid">
+      <div class="exp-img-grid reveal-left" style="height:460px">
+        <div class="exp-img-tall img-zoom-container">
+          <img src="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?w=600&q=80" alt="Chef at work" loading="lazy">
+        </div>
+        <div class="exp-img-col">
+          <div class="exp-img img-zoom-container">
+            <img src="https://images.unsplash.com/photo-1481671703460-040cb8a2d909?w=400&q=80" alt="Plating a dish" loading="lazy">
+          </div>
+          <div class="exp-img img-zoom-container">
+            <img src="https://images.unsplash.com/photo-1529042410759-befb1204b468?w=400&q=80" alt="Fresh ingredients" loading="lazy">
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal-right">
+        <div class="section-label mb-5">Our Philosophy</div>
+        <h2 class="text-4xl mb-6">We Cook with<br><span class="gradient-text">Purpose</span></h2>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-year">Ingredient First</div>
+            <div class="timeline-title">We source before we cook</div>
+            <div class="timeline-desc">Our menu is written after our farmers call. We build dishes around what's exceptional that week — not the other way around.</div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-year">Technique Driven</div>
+            <div class="timeline-title">Classical foundation, modern expression</div>
+            <div class="timeline-desc">Our chefs trained in the finest kitchens across France, Italy, and Japan. We honour tradition while pushing boundaries.</div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-year">People Centred</div>
+            <div class="timeline-title">The guest is always our focus</div>
+            <div class="timeline-desc">Every interaction — from greeting to farewell — is designed to make you feel genuinely seen and valued.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TIMELINE -->
+<section class="section-pad" style="background:var(--surface-alt);border-top:1px solid var(--border-subtle)" aria-label="Our history">
+  <div class="container">
+    <div class="section-header centered reveal">
+      <div class="section-label">Our Journey</div>
+      <h2>25 Years of Excellence</h2>
+    </div>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:var(--sp-6)" class="reveal-stagger">
+      <div class="card card-body" style="text-align:center">
+        <div class="text-gold fw-700 font-ui text-xs mb-3" style="text-transform:uppercase;letter-spacing:0.15em">1998</div>
+        <div class="text-xl fw-700 font-heading text-cream mb-2">The Beginning</div>
+        <div class="text-sm text-muted">Chef Marco opened Aurelia in a 40-seat townhouse, focusing on honest Italian cooking with French technique.</div>
+      </div>
+      <div class="card card-body" style="text-align:center">
+        <div class="text-gold fw-700 font-ui text-xs mb-3" style="text-transform:uppercase;letter-spacing:0.15em">2004</div>
+        <div class="text-xl fw-700 font-heading text-cream mb-2">First Recognition</div>
+        <div class="text-sm text-muted">Awarded "Best New Restaurant" by Zagat. The James Beard Foundation nominated Aurelia for Outstanding Restaurant.</div>
+      </div>
+      <div class="card card-body" style="text-align:center">
+        <div class="text-gold fw-700 font-ui text-xs mb-3" style="text-transform:uppercase;letter-spacing:0.15em">2010</div>
+        <div class="text-xl fw-700 font-heading text-cream mb-2">Expansion</div>
+        <div class="text-sm text-muted">Relocated to our current home at 12 Grand Boulevard, adding the wine cellar and private dining room.</div>
+      </div>
+      <div class="card card-body" style="text-align:center">
+        <div class="text-gold fw-700 font-ui text-xs mb-3" style="text-transform:uppercase;letter-spacing:0.15em">2016</div>
+        <div class="text-xl fw-700 font-heading text-cream mb-2">Michelin Recognition</div>
+        <div class="text-sm text-muted">First appearance in the Michelin Guide New York. Celebrated with a 10-course retrospective tasting menu.</div>
+      </div>
+      <div class="card card-body" style="text-align:center">
+        <div class="text-gold fw-700 font-ui text-xs mb-3" style="text-transform:uppercase;letter-spacing:0.15em">2020</div>
+        <div class="text-xl fw-700 font-heading text-cream mb-2">Resilience</div>
+        <div class="text-sm text-muted">Launched Aurelia at Home during closures, delivering chef-prepared meal kits to 3,000+ households.</div>
+      </div>
+      <div class="card card-body" style="text-align:center">
+        <div class="text-gold fw-700 font-ui text-xs mb-3" style="text-transform:uppercase;letter-spacing:0.15em">2024</div>
+        <div class="text-xl fw-700 font-heading text-cream mb-2">Today</div>
+        <div class="text-sm text-muted">Serving 50,000+ guests annually, with an 18-month waiting list for the chef's table and online ordering.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CHEF TEAM -->
+<section class="section-pad" aria-label="Our chef team">
+  <div class="container">
+    <div class="section-header centered reveal">
+      <div class="section-label">The Culinary Team</div>
+      <h2>Meet Our Chefs</h2>
+      <p>Trained in the world's finest kitchens — driven by a shared passion for creating extraordinary food.</p>
+    </div>
+
+    <div class="chef-grid reveal-stagger">
+      <div class="chef-card">
+        <div class="chef-card-image">
+          <img src="https://images.unsplash.com/photo-1583394293214-f15b67b1c83d?w=400&q=80" alt="Chef Marco Aureli" loading="lazy">
+        </div>
+        <div class="chef-card-body">
+          <div class="chef-role">Founder & Executive Chef</div>
+          <h3 class="chef-name">Marco Aureli</h3>
+          <p class="chef-bio">Trained at Le Cordon Bleu Paris and apprenticed under Joel Robuchon. Marco's philosophy — "let the ingredient speak" — defines Aurelia's identity.</p>
+        </div>
+      </div>
+
+      <div class="chef-card">
+        <div class="chef-card-image">
+          <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=400&q=80" alt="Chef Yuki Tanaka" loading="lazy">
+        </div>
+        <div class="chef-card-body">
+          <div class="chef-role">Head Chef</div>
+          <h3 class="chef-name">Yuki Tanaka</h3>
+          <p class="chef-bio">Raised in Kyoto, Yuki brings Japanese precision and aesthetic sensibility to Western cuisine. Her plating style has been called "edible sculpture."</p>
+        </div>
+      </div>
+
+      <div class="chef-card">
+        <div class="chef-card-image">
+          <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=400&q=80" alt="Chef Sophie Laurent" loading="lazy">
+        </div>
+        <div class="chef-card-body">
+          <div class="chef-role">Pastry Chef</div>
+          <h3 class="chef-name">Sophie Laurent</h3>
+          <p class="chef-bio">A Michelin-starred pastry chef from Lyon, Sophie creates desserts that are as visually breathtaking as they are delicious. Her crème brûlée is legendary.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AWARDS -->
+<section class="section-pad" style="background:var(--surface-alt)" aria-label="Awards and recognition">
+  <div class="container">
+    <div class="section-header centered reveal">
+      <div class="section-label">Recognition</div>
+      <h2>Awards & Honours</h2>
+    </div>
+    <div class="awards-grid reveal-stagger">
+      <div class="award-card">
+        <div class="award-card-icon">🌟</div>
+        <div class="award-card-name">Michelin Guide</div>
+        <div class="award-card-year">2016, 2018, 2020, 2022, 2024</div>
+      </div>
+      <div class="award-card">
+        <div class="award-card-icon">🏆</div>
+        <div class="award-card-name">James Beard Nominee</div>
+        <div class="award-card-year">2004, 2008, 2012</div>
+      </div>
+      <div class="award-card">
+        <div class="award-card-icon">📰</div>
+        <div class="award-card-name">Zagat Top 10</div>
+        <div class="award-card-year">Every year since 2003</div>
+      </div>
+      <div class="award-card">
+        <div class="award-card-icon">🍷</div>
+        <div class="award-card-name">Wine Spectator Award</div>
+        <div class="award-card-year">Best of Award of Excellence 2019–2024</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PHILOSOPHY QUOTE -->
+<section style="padding:var(--sp-24) 0;background:var(--clr-charcoal);text-align:center;border-top:1px solid var(--border-subtle)" aria-label="Chef's quote">
+  <div class="container container--narrow">
+    <div class="reveal">
+      <div class="section-label mb-8">Chef Marco's Words</div>
+      <blockquote style="font-family:var(--font-display);font-style:italic;font-size:var(--text-3xl);font-weight:300;color:var(--clr-cream);line-height:1.5;margin-bottom:var(--sp-8)">
+        "A great meal is not about technical perfection. It is about a moment 
+        of genuine connection — between the cook and the guest, between the 
+        land and the table, between what we remember and what we dream of next."
+      </blockquote>
+      <div style="display:flex;align-items:center;justify-content:center;gap:var(--sp-3)">
+        <div class="divider--gold" style="display:inline-block"></div>
+        <div class="text-gold font-ui fw-600 text-sm" style="text-transform:uppercase;letter-spacing:0.15em">Marco Aureli, Founder</div>
+        <div class="divider--gold" style="display:inline-block"></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo"><div class="nav-logo-mark">A</div><div class="nav-logo-text">Aurelia <span>Fine Dining</span></div></a>
+        <p>An elevated dining destination where culinary artistry meets exceptional hospitality.</p>
+        <div class="footer-social">
+          <a href="#" class="footer-social-link" aria-label="Instagram">📸</a>
+          <a href="#" class="footer-social-link" aria-label="Facebook">👥</a>
+          <a href="#" class="footer-social-link" aria-label="Twitter">🐦</a>
+          <a href="#" class="footer-social-link" aria-label="TikTok">🎵</a>
+        </div>
+      </div>
+      <div>
+        <h3 class="footer-heading">Navigate</h3>
+        <ul class="footer-links">
+          <li><a href="index.html" class="footer-link">Home</a></li>
+          <li><a href="about.html" class="footer-link">About Us</a></li>
+          <li><a href="menu.html" class="footer-link">Our Menu</a></li>
+          <li><a href="reservation.html" class="footer-link">Reservations</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer-heading">Hours</h3>
+        <div class="footer-links">
+          <div class="footer-hours-row"><span class="day">Mon–Fri</span><span>12–10 PM</span></div>
+          <div class="footer-hours-row"><span class="day">Saturday</span><span>11 AM–11 PM</span></div>
+          <div class="footer-hours-row"><span class="day">Sunday</span><span>11 AM–9 PM</span></div>
+        </div>
+      </div>
+      <div>
+        <h3 class="footer-heading">Newsletter</h3>
+        <p class="footer-link" style="color:var(--text-muted);font-size:var(--text-sm);margin-bottom:1rem">Seasonal menus and exclusive offers.</p>
+        <div class="footer-newsletter">
+          <input type="email" placeholder="Your email" aria-label="Email for newsletter">
+          <button class="btn btn--primary btn--sm">→</button>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-bottom-text">© 2026 Aurelia Fine Dining. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#" class="footer-bottom-link">Privacy Policy</a>
+        <a href="#" class="footer-bottom-link">Terms of Service</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div class="cart-overlay" role="presentation"></div>
+<aside class="cart-drawer" role="complementary" aria-label="Shopping cart">
+  <div class="cart-header"><h2 class="cart-title">Your Order 🛒</h2><button class="cart-close" aria-label="Close cart">✕</button></div>
+  <div class="cart-empty" style="display:flex"><div class="cart-empty-icon">🍽️</div><div class="cart-empty-text">Your cart is empty</div><a href="menu.html" class="btn btn--primary mt-4">Browse Menu →</a></div>
+  <div class="cart-items" role="list"></div>
+  <div class="cart-coupon"><input type="text" placeholder="Promo code" aria-label="Promo code"><button class="btn btn--outline-gold btn--sm">Apply</button></div>
+  <div class="cart-totals">
+    <div class="cart-total-row"><span>Subtotal</span><span class="total-subtotal">$0.00</span></div>
+    <div class="cart-total-row"><span>Discount</span><span class="total-discount">—</span></div>
+    <div class="cart-total-row"><span>Delivery</span><span class="total-delivery">—</span></div>
+    <div class="cart-total-row"><span>Tax</span><span class="total-tax">—</span></div>
+    <div class="cart-total-row grand"><span>Total</span><span class="total-grand total-value">$0.00</span></div>
+  </div>
+  <div class="cart-checkout-btn"><a href="order.html" class="btn btn--primary" style="width:100%;justify-content:center">Proceed to Checkout →</a></div>
+</aside>
+<div class="toast-container" aria-live="polite"></div>
+
+<script src="js/core.js"></script>
+<script src="js/cart.js"></script>
+</body>
+</html>

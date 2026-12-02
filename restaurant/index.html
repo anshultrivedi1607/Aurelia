@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aurelia — Premium Dining Experience</title>
+  <meta name="description" content="Aurelia Restaurant — Where culinary artistry meets elegant ambiance. Book a table or order online for an unforgettable fine dining experience.">
+  <meta property="og:title" content="Aurelia — Premium Dining Experience">
+  <meta property="og:description" content="Michelin-star quality dining with seasonal menus, exceptional service, and an unforgettable atmosphere.">
+  <meta name="theme-color" content="#111111">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="css/design-system.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+<!-- PAGE LOADER -->
+<div id="page-loader" role="status" aria-label="Loading">
+  <div class="loader-logo">Aurelia</div>
+  <div class="loader-bar-track">
+    <div class="loader-bar"></div>
+  </div>
+</div>
+
+<!-- SCROLL PROGRESS -->
+<div class="scroll-progress" role="progressbar" aria-label="Page scroll progress"></div>
+
+<!-- MOUSE GLOW -->
+<div class="mouse-glow" aria-hidden="true"></div>
+
+<!-- NAVBAR -->
+<header id="navbar" class="navbar transparent" role="banner">
+  <nav class="container nav-inner" aria-label="Primary navigation">
+    <a href="index.html" class="nav-logo" aria-label="Aurelia Home">
+      <div class="nav-logo-mark" aria-hidden="true">A</div>
+      <div class="nav-logo-text">
+        Aurelia
+        <span>Fine Dining</span>
+      </div>
+    </a>
+
+    <ul class="nav-links" role="list">
+      <li><a href="index.html"       class="nav-link active" aria-current="page">Home</a></li>
+      <li><a href="about.html"       class="nav-link">About</a></li>
+      <li><a href="menu.html"        class="nav-link">Menu</a></li>
+      <li><a href="reservation.html" class="nav-link">Reserve</a></li>
+      <li><a href="offers.html"      class="nav-link">Offers</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <button class="nav-cart-btn ripple-container" id="cart-btn" aria-label="Open cart (0 items)">
+        🛒
+        <span class="cart-count" aria-live="polite" style="display:none">0</span>
+      </button>
+      <a href="reservation.html" class="btn btn--primary btn--sm hide-mobile">Book a Table</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<!-- MOBILE NAV -->
+<nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation">
+  <a href="index.html"       class="mobile-nav-link">Home <span>→</span></a>
+  <a href="about.html"       class="mobile-nav-link">About <span>→</span></a>
+  <a href="menu.html"        class="mobile-nav-link">Menu <span>→</span></a>
+  <a href="reservation.html" class="mobile-nav-link">Reserve <span>→</span></a>
+  <a href="offers.html"      class="mobile-nav-link">Offers <span>→</span></a>
+  <div style="margin-top:2rem;display:flex;flex-direction:column;gap:1rem">
+    <a href="reservation.html" class="btn btn--primary">Book a Table</a>
+    <a href="order.html" class="btn btn--outline">Order Online</a>
+  </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero-section" id="hero" aria-label="Welcome to Aurelia">
+  <div class="hero-bg" aria-hidden="true">
+    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1800&q=85" 
+         alt="" role="presentation" fetchpriority="high">
+    <div class="hero-overlay"></div>
+    <div class="hero-gradient-bottom"></div>
+  </div>
+
+  <!-- Floating food elements -->
+  <div class="hero-floats" aria-hidden="true">
+    <div class="hero-float hero-float--1 animate-float">
+      <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?w=300&q=80" alt="">
+    </div>
+    <div class="hero-float hero-float--2 animate-float-alt">
+      <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=300&q=80" alt="">
+    </div>
+    <div class="hero-float hero-float--3 animate-float">
+      <img src="https://images.unsplash.com/photo-1470124182917-cc6e71b22ecc?w=300&q=80" alt="">
+    </div>
+  </div>
+
+  <div class="container hero-content">
+    <div class="hero-eyebrow reveal animate-fade-down">
+      <span class="section-label">Michelin Recognised · Est. 1998</span>
+    </div>
+
+    <h1 class="hero-title reveal delay-200">
+      <span class="hero-title-line">Where Every</span>
+      <span class="hero-title-line hero-title-accent display-text">Dish Tells</span>
+      <span class="hero-title-line">a Story</span>
+    </h1>
+
+    <p class="hero-tagline reveal delay-400">
+      Experience the art of exceptional dining — crafted with the finest 
+      seasonal ingredients and served with gracious elegance.
+    </p>
+
+    <div class="hero-ctas reveal delay-600">
+      <a href="reservation.html" class="btn btn--primary btn--lg ripple-container">
+        🗓️ Book a Table
+      </a>
+      <a href="order.html" class="btn btn--outline btn--lg ripple-container">
+        🛒 Order Online
+      </a>
+    </div>
+
+    <div class="hero-meta reveal delay-800">
+      <span class="hero-meta-item">
+        <span class="hero-meta-icon">⏰</span>
+        Open Daily 12–10 PM
+      </span>
+      <span class="hero-meta-sep" aria-hidden="true">·</span>
+      <span class="hero-meta-item">
+        <span class="hero-meta-icon">📍</span>
+        12 Grand Boulevard, Midtown
+      </span>
+      <span class="hero-meta-sep" aria-hidden="true">·</span>
+      <span class="hero-meta-item">
+        <span class="hero-meta-icon">📞</span>
+        +1 (555) 924-8800
+      </span>
+    </div>
+  </div>
+
+  <!-- Scroll indicator -->
+  <div class="hero-scroll-indicator" aria-hidden="true">
+    <div class="scroll-line"></div>
+    <span>Scroll to explore</span>
+  </div>
+</section>
+
+<!-- MARQUEE STRIP -->
+<section class="marquee-section" aria-hidden="true">
+  <div class="marquee-wrapper">
+    <div class="marquee-track">
+      <span>🍽️ Fine Dining</span>
+      <span class="sep">✦</span>
+      <span>🌿 Farm to Table</span>
+      <span class="sep">✦</span>
+      <span>🍷 Curated Wine List</span>
+      <span class="sep">✦</span>
+      <span>👨‍🍳 Award-Winning Chefs</span>
+      <span class="sep">✦</span>
+      <span>🌟 Michelin Recognised</span>
+      <span class="sep">✦</span>
+      <span>🎉 Private Events</span>
+      <span class="sep">✦</span>
+      <span>🍽️ Fine Dining</span>
+      <span class="sep">✦</span>
+      <span>🌿 Farm to Table</span>
+      <span class="sep">✦</span>
+      <span>🍷 Curated Wine List</span>
+      <span class="sep">✦</span>
+      <span>👨‍🍳 Award-Winning Chefs</span>
+      <span class="sep">✦</span>
+    </div>
+  </div>
+</section>
+
+<!-- STATS SECTION -->
+<section class="stats-section section-pad" aria-label="Restaurant statistics">
+  <div class="container">
+    <div class="stats-grid reveal-stagger">
+      <div class="stat-item">
+        <div class="stat-number" data-count="25" data-suffix="+">25+</div>
+        <div class="stat-label">Years of Excellence</div>
+      </div>
+      <div class="stat-separator" aria-hidden="true"></div>
+      <div class="stat-item">
+        <div class="stat-number" data-count="48">48</div>
+        <div class="stat-label">Signature Dishes</div>
+      </div>
+      <div class="stat-separator" aria-hidden="true"></div>
+      <div class="stat-item">
+        <div class="stat-number" data-count="50000" data-suffix="+">50k+</div>
+        <div class="stat-label">Happy Guests</div>
+      </div>
+      <div class="stat-separator" aria-hidden="true"></div>
+      <div class="stat-item">
+        <div class="stat-number" data-count="18">18</div>
+        <div class="stat-label">Awards Won</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE SECTION -->
+<section class="experience-section section-pad" aria-label="Our experience">
+  <div class="container">
+    <div class="experience-grid">
+      <div class="experience-text reveal-left">
+        <div class="section-label mb-6">Our Philosophy</div>
+        <h2 class="text-4xl mb-6">
+          Crafted with<br>
+          <span class="gradient-text">Passion & Precision</span>
+        </h2>
+        <p class="text-secondary text-lg mb-8" style="line-height:1.8">
+          At Aurelia, we believe dining is more than nourishment—it's an experience 
+          that engages all senses. Our kitchen sources the finest seasonal ingredients 
+          from local farmers and artisan producers, transforming them into dishes that 
+          tell a story with every bite.
+        </p>
+        <div class="experience-features reveal-stagger">
+          <div class="experience-feature">
+            <div class="feature-icon">🌱</div>
+            <div>
+              <div class="feature-title">Farm to Table</div>
+              <div class="feature-desc">Ingredients sourced within 50 miles daily</div>
+            </div>
+          </div>
+          <div class="experience-feature">
+            <div class="feature-icon">👨‍🍳</div>
+            <div>
+              <div class="feature-title">Master Chefs</div>
+              <div class="feature-desc">Trained at Le Cordon Bleu & Noma</div>
+            </div>
+          </div>
+          <div class="experience-feature">
+            <div class="feature-icon">🍷</div>
+            <div>
+              <div class="feature-title">Wine Cellar</div>
+              <div class="feature-desc">500+ labels curated by our sommelier</div>
+            </div>
+          </div>
+        </div>
+        <a href="about.html" class="btn btn--outline-gold mt-8">Discover Our Story →</a>
+      </div>
+
+      <div class="experience-images reveal-right">
+        <div class="exp-img-grid">
+          <div class="exp-img exp-img-tall img-zoom-container">
+            <img src="https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?w=600&q=80" alt="Restaurant interior with elegant lighting" loading="lazy">
+          </div>
+          <div class="exp-img-col">
+            <div class="exp-img img-zoom-container">
+              <img src="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?w=400&q=80" alt="Chef preparing a dish" loading="lazy">
+            </div>
+            <div class="exp-img img-zoom-container">
+              <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=400&q=80" alt="Fine dining table setting" loading="lazy">
+            </div>
+          </div>
+        </div>
+        <!-- Floating award badge -->
+        <div class="award-badge animate-float-subtle">
+          <div class="award-icon">🌟</div>
+          <div>
+            <div class="award-title">Michelin Guide</div>
+            <div class="award-sub">Recommended 2024</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURED MENU -->
+<section class="featured-section section-pad" aria-label="Featured menu items">
+  <div class="container">
+    <div class="section-header centered reveal">
+      <div class="section-label">Taste the Best</div>
+      <h2>Chef's Recommendations</h2>
+      <p>Handpicked by our executive chef — each dish represents the pinnacle of seasonal creativity.</p>
+    </div>
+
+    <div class="featured-grid reveal-stagger">
+      <article class="featured-card" tabindex="0">
+        <div class="featured-card-image img-zoom-container">
+          <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=600&q=80" 
+               alt="Pan-Seared Sea Bass" loading="lazy">
+          <div class="featured-card-badge">Signature</div>
+        </div>
+        <div class="featured-card-body">
+          <div class="featured-card-meta">Main Course · Gluten Free</div>
+          <h3 class="featured-card-title">Pan-Seared Sea Bass</h3>
+          <p class="featured-card-desc">Atlantic sea bass with saffron beurre blanc, crispy capers, and fennel salad</p>
+          <div class="featured-card-footer">
+            <span class="featured-card-price">$38</span>
+            <div class="stars" aria-label="4.9 out of 5 stars">★★★★★</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="featured-card featured-card--large" tabindex="0">
+        <div class="featured-card-image img-zoom-container">
+          <img src="https://images.unsplash.com/photo-1558030006-450675393462?w=800&q=80" 
+               alt="Wagyu Beef Tenderloin" loading="lazy">
+          <div class="featured-card-badge badge--gold">Premium</div>
+        </div>
+        <div class="featured-card-body">
+          <div class="featured-card-meta">Main Course · Gluten Free</div>
+          <h3 class="featured-card-title">Wagyu Beef Tenderloin</h3>
+          <p class="featured-card-desc">A5 Wagyu tenderloin, butter-basted with herbs, truffle jus, and pomme purée</p>
+          <div class="featured-card-footer">
+            <span class="featured-card-price">$68</span>
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="featured-card" tabindex="0">
+        <div class="featured-card-image img-zoom-container">
+          <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=600&q=80" 
+               alt="Tagliatelle al Ragù" loading="lazy">
+          <div class="featured-card-badge">Bestseller</div>
+        </div>
+        <div class="featured-card-body">
+          <div class="featured-card-meta">Pasta · Chef's Favourite</div>
+          <h3 class="featured-card-title">Tagliatelle al Ragù</h3>
+          <p class="featured-card-desc">Slow-braised Bolognese over hand-rolled tagliatelle — a classic done right</p>
+          <div class="featured-card-footer">
+            <span class="featured-card-price">$26</span>
+            <div class="stars" aria-label="4.9 out of 5 stars">★★★★★</div>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div class="text-center mt-12 reveal">
+      <a href="menu.html" class="btn btn--primary btn--lg ripple-container">
+        Explore Full Menu →
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- RESERVATION BANNER -->
+<section class="res-banner section-pad" aria-label="Book a table">
+  <div class="res-banner-bg" aria-hidden="true">
+    <img src="https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?w=1600&q=80" alt="" loading="lazy">
+    <div class="res-banner-overlay"></div>
+  </div>
+  <div class="container res-banner-content">
+    <div class="reveal-left">
+      <div class="section-label mb-4">Reservations</div>
+      <h2 class="text-5xl mb-6">Reserve Your<br><span class="gradient-text">Perfect Evening</span></h2>
+      <p class="text-secondary text-lg" style="max-width:50ch;line-height:1.8">
+        Whether it's an intimate dinner for two or a celebration for twenty, 
+        we'll craft an experience as unique as the occasion.
+      </p>
+    </div>
+    <div class="res-banner-ctas reveal-right">
+      <a href="reservation.html" class="btn btn--primary btn--xl ripple-container">
+        🗓️ Reserve a Table
+      </a>
+      <a href="tel:+15559248800" class="btn btn--outline btn--xl">
+        📞 Call Us
+      </a>
+      <p class="res-banner-note">Average wait: under 2 minutes · Free cancellation up to 2 hours</p>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials-section section-pad" aria-label="Customer testimonials">
+  <div class="container">
+    <div class="section-header centered reveal">
+      <div class="section-label">What They Say</div>
+      <h2>Voices of Our Guests</h2>
+      <div class="testimonials-overall">
+        <span class="stars" aria-label="4.9 overall rating">★★★★★</span>
+        <span class="text-muted text-sm">4.9 · 2,400+ reviews on Google</span>
+      </div>
+    </div>
+
+    <div class="testimonials-carousel" id="testimonials-carousel">
+      <div class="testimonials-track" id="testimonials-track">
+        <div class="testimonial-card">
+          <div class="stars" aria-label="5 stars">★★★★★</div>
+          <p class="testimonial-quote">The Wagyu tenderloin was a revelation. Every element on the plate was purposeful and perfect. Service was impeccable — our server remembered my anniversary and surprised us with a complimentary dessert.</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">👤</div>
+            <div>
+              <div class="testimonial-name">James Whitfield</div>
+              <div class="testimonial-date">June 2026 · Verified Diner</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars" aria-label="5 stars">★★★★★</div>
+          <p class="testimonial-quote">Aurelia has redefined what fine dining means to me. The lobster linguine was extraordinary — the pasta perfectly al dente, the lobster sweet and tender. I'll be back for every special occasion.</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">👤</div>
+            <div>
+              <div class="testimonial-name">Sophia Chen</div>
+              <div class="testimonial-date">May 2026 · Regular Guest</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars" aria-label="5 stars">★★★★★</div>
+          <p class="testimonial-quote">The truffle funghi pizza is unlike anything I've had. The ambiance is magical — soft lighting, perfect music, and a team that genuinely cares. Aurelia isn't just dinner, it's an event.</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">👤</div>
+            <div>
+              <div class="testimonial-name">Marcus Alderton</div>
+              <div class="testimonial-date">April 2026 · Food Critic</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars" aria-label="5 stars">★★★★★</div>
+          <p class="testimonial-quote">Celebrated my 40th here. The private dining room was set up beautifully with our photos and flowers we didn't even ask for. The chef sent a personal note. Truly exceptional hospitality.</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">👤</div>
+            <div>
+              <div class="testimonial-name">Elena Rosenthal</div>
+              <div class="testimonial-date">March 2026 · Birthday Celebration</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="testimonials-nav reveal">
+      <button class="testimonials-btn" id="tes-prev" aria-label="Previous testimonial">←</button>
+      <div class="testimonials-dots" id="tes-dots" role="tablist" aria-label="Testimonial navigation"></div>
+      <button class="testimonials-btn" id="tes-next" aria-label="Next testimonial">→</button>
+    </div>
+  </div>
+</section>
+
+<!-- QUICK OFFER BANNER -->
+<section class="quick-offer section-pad" aria-label="Current offer">
+  <div class="container">
+    <div class="quick-offer-card reveal">
+      <div class="quick-offer-content">
+        <span class="badge badge--gold animate-pulse">Limited Time</span>
+        <h2 class="text-3xl mt-4">Chef's Tasting Menu — <span class="gradient-text">20% Off</span></h2>
+        <p class="text-secondary mt-3" style="max-width:55ch">
+          Book a 7-course tasting menu experience this month and receive 20% off with code <strong class="text-gold">TASTE20</strong>. 
+          Includes wine pairing recommendations.
+        </p>
+        <div class="flex items-center gap-6 mt-8 flex-wrap">
+          <a href="reservation.html" class="btn btn--primary btn--lg ripple-container">Claim Offer</a>
+          <a href="offers.html" class="btn btn--ghost">See All Offers →</a>
+        </div>
+      </div>
+      <div class="quick-offer-image" aria-hidden="true">
+        <img src="https://images.unsplash.com/photo-1476124369491-e7addf5db371?w=600&q=80" alt="" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo" aria-label="Aurelia Home">
+          <div class="nav-logo-mark">A</div>
+          <div class="nav-logo-text">Aurelia <span>Fine Dining</span></div>
+        </a>
+        <p>An elevated dining destination where culinary artistry meets exceptional hospitality. Every meal is a memory.</p>
+        <div class="footer-social" role="list">
+          <a href="#" class="footer-social-link" aria-label="Instagram">📸</a>
+          <a href="#" class="footer-social-link" aria-label="Facebook">👥</a>
+          <a href="#" class="footer-social-link" aria-label="Twitter / X">🐦</a>
+          <a href="#" class="footer-social-link" aria-label="TikTok">🎵</a>
+        </div>
+      </div>
+
+      <div>
+        <h3 class="footer-heading">Navigate</h3>
+        <ul class="footer-links" role="list">
+          <li><a href="index.html"       class="footer-link">Home</a></li>
+          <li><a href="about.html"       class="footer-link">About Us</a></li>
+          <li><a href="menu.html"        class="footer-link">Our Menu</a></li>
+          <li><a href="reservation.html" class="footer-link">Reservations</a></li>
+          <li><a href="gallery.html"     class="footer-link">Gallery</a></li>
+          <li><a href="contact.html"     class="footer-link">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer-heading">Hours</h3>
+        <div class="footer-links">
+          <div class="footer-hours-row"><span class="day">Monday–Friday</span><span>12–10 PM</span></div>
+          <div class="footer-hours-row"><span class="day">Saturday</span><span>11 AM–11 PM</span></div>
+          <div class="footer-hours-row"><span class="day">Sunday</span><span>11 AM–9 PM</span></div>
+        </div>
+        <div style="margin-top:1.5rem">
+          <a href="tel:+15559248800" class="footer-link">📞 +1 (555) 924-8800</a>
+          <a href="mailto:hello@aurelia.com" class="footer-link mt-2" style="display:block;margin-top:0.5rem">✉️ hello@aurelia.com</a>
+          <div class="footer-link mt-2" style="margin-top:0.5rem">📍 12 Grand Blvd, Midtown</div>
+        </div>
+      </div>
+
+      <div>
+        <h3 class="footer-heading">Newsletter</h3>
+        <p class="footer-link" style="color:var(--text-muted);font-size:var(--text-sm);margin-bottom:1rem">
+          Get seasonal menus, exclusive offers, and event invitations delivered to your inbox.
+        </p>
+        <div class="footer-newsletter">
+          <input type="email" placeholder="Your email address" aria-label="Email for newsletter">
+          <button class="btn btn--primary btn--sm">→</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p class="footer-bottom-text">© 2026 Aurelia Fine Dining. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#" class="footer-bottom-link">Privacy Policy</a>
+        <a href="#" class="footer-bottom-link">Terms of Service</a>
+        <a href="#" class="footer-bottom-link">Accessibility</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- CART OVERLAY & DRAWER -->
+<div class="cart-overlay" id="cart-overlay" role="presentation"></div>
+<aside class="cart-drawer" id="cart-drawer" role="complementary" aria-label="Shopping cart">
+  <div class="cart-header">
+    <h2 class="cart-title">Your Order 🛒</h2>
+    <button class="cart-close" id="cart-close-btn" aria-label="Close cart">✕</button>
+  </div>
+  <div class="cart-empty" style="display:flex" aria-live="polite">
+    <div class="cart-empty-icon" aria-hidden="true">🍽️</div>
+    <div class="cart-empty-text">Your cart is empty</div>
+    <p class="text-muted text-sm text-center" style="max-width:25ch">Add something delicious from our menu to get started</p>
+    <a href="menu.html" class="btn btn--primary mt-4">Browse Menu →</a>
+  </div>
+  <div class="cart-items" id="cart-items" role="list"></div>
+  <div class="cart-coupon">
+    <input type="text" placeholder="Promo code" aria-label="Promo code">
+    <button class="btn btn--outline-gold btn--sm">Apply</button>
+  </div>
+  <div class="cart-totals" role="group" aria-label="Order totals">
+    <div class="cart-total-row"><span>Subtotal</span><span class="total-subtotal">$0.00</span></div>
+    <div class="cart-total-row"><span>Discount</span><span class="total-discount">—</span></div>
+    <div class="cart-total-row"><span>Delivery</span><span class="total-delivery">—</span></div>
+    <div class="cart-total-row"><span>Tax (8%)</span><span class="total-tax">—</span></div>
+    <div class="cart-total-row grand"><span>Total</span><span class="total-grand total-value">$0.00</span></div>
+  </div>
+  <div class="cart-checkout-btn">
+    <a href="order.html" class="btn btn--primary" style="width:100%;justify-content:center">
+      Proceed to Checkout →
+    </a>
+  </div>
+</aside>
+
+<!-- TOAST CONTAINER -->
+<div class="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+<script src="js/core.js"></script>
+<script src="js/cart.js"></script>
+<script>
+// Hero title animation
+document.querySelectorAll('.hero-title-line').forEach((line, i) => {
+  line.style.opacity = '0';
+  line.style.transform = 'translateY(40px)';
+  setTimeout(() => {
+    line.style.transition = 'opacity 0.8s cubic-bezier(0.65,0,0.35,1), transform 0.8s cubic-bezier(0.65,0,0.35,1)';
+    line.style.opacity = '1';
+    line.style.transform = 'translateY(0)';
+  }, 900 + i * 180);
+});
+
+// Testimonials carousel
+const track = document.getElementById('testimonials-track');
+const dotsContainer = document.getElementById('tes-dots');
+const cards = track?.querySelectorAll('.testimonial-card');
+let currentSlide = 0;
+let autoplayInterval;
+
+if (track && cards && cards.length > 0) {
+  // Create dots
+  cards.forEach((_, i) => {
+    const dot = document.createElement('button');
+    dot.className = `testimonial-dot ${i === 0 ? 'active' : ''}`;
+    dot.setAttribute('role', 'tab');
+    dot.setAttribute('aria-label', `Testimonial ${i + 1}`);
+    dot.setAttribute('aria-selected', i === 0);
+    dot.addEventListener('click', () => goToSlide(i));
+    dotsContainer?.appendChild(dot);
+  });
+
+  function goToSlide(n) {
+    currentSlide = (n + cards.length) % cards.length;
+    const cardWidth = cards[0].offsetWidth + 24;
+    track.style.transform = `translateX(-${currentSlide * cardWidth}px)`;
+    dotsContainer?.querySelectorAll('.testimonial-dot').forEach((dot, i) => {
+      dot.classList.toggle('active', i === currentSlide);
+      dot.setAttribute('aria-selected', i === currentSlide);
+    });
+  }
+
+  document.getElementById('tes-prev')?.addEventListener('click', () => {
+    clearInterval(autoplayInterval);
+    goToSlide(currentSlide - 1);
+    startAutoplay();
+  });
+
+  document.getElementById('tes-next')?.addEventListener('click', () => {
+    clearInterval(autoplayInterval);
+    goToSlide(currentSlide + 1);
+    startAutoplay();
+  });
+
+  function startAutoplay() {
+    autoplayInterval = setInterval(() => goToSlide(currentSlide + 1), 5000);
+  }
+  startAutoplay();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reserve a Table — Aurelia Fine Dining</title>
+  <meta name="description" content="Reserve your table at Aurelia. Choose your date, time, and seating preference for an unforgettable dining experience.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="css/design-system.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+<div id="page-loader"><div class="loader-logo">Aurelia</div><div class="loader-bar-track"><div class="loader-bar"></div></div></div>
+<div class="scroll-progress"></div>
+
+<!-- NAVBAR -->
+<header id="navbar" class="navbar transparent">
+  <nav class="container nav-inner">
+    <a href="index.html" class="nav-logo"><div class="nav-logo-mark">A</div><div class="nav-logo-text">Aurelia <span>Fine Dining</span></div></a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="about.html" class="nav-link">About</a></li>
+      <li><a href="menu.html" class="nav-link">Menu</a></li>
+      <li><a href="reservation.html" class="nav-link active" aria-current="page">Reserve</a></li>
+      <li><a href="offers.html" class="nav-link">Offers</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="nav-cart-btn ripple-container" aria-label="Open cart">🛒<span class="cart-count" style="display:none">0</span></button>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation"><span class="hamburger-line"></span><span class="hamburger-line"></span><span class="hamburger-line"></span></button>
+    </div>
+  </nav>
+</header>
+<nav id="mobile-nav" class="mobile-nav">
+  <a href="index.html" class="mobile-nav-link">Home <span>→</span></a>
+  <a href="about.html" class="mobile-nav-link">About <span>→</span></a>
+  <a href="menu.html" class="mobile-nav-link">Menu <span>→</span></a>
+  <a href="reservation.html" class="mobile-nav-link">Reserve <span>→</span></a>
+  <a href="offers.html" class="mobile-nav-link">Offers <span>→</span></a>
+</nav>
+
+<main>
+<div class="container">
+  <div class="reservation-layout">
+
+    <!-- LEFT: FORM -->
+    <div class="reservation-main">
+      <div class="reveal">
+        <div class="section-label mb-4">Reservations</div>
+        <h1 class="text-5xl mb-3">Book Your <span class="gradient-text">Table</span></h1>
+        <p class="text-secondary text-lg mb-10" style="line-height:1.8;max-width:55ch">
+          Select your preferred date, time, and dining preference. We'll have everything ready for your arrival.
+        </p>
+      </div>
+
+      <form id="reservation-form" novalidate>
+
+        <!-- STEP 1: Date -->
+        <div class="reveal" style="margin-bottom:var(--sp-8)">
+          <h2 class="text-2xl mb-4" style="font-weight:700;color:var(--clr-cream)">
+            <span class="text-gold">01</span> &nbsp; Choose a Date
+          </h2>
+
+          <div id="calendar-header" class="calendar-header" style="margin-bottom:var(--sp-4)">
+            <button type="button" class="calendar-nav" id="cal-prev" aria-label="Previous month">‹</button>
+            <div class="calendar-month" id="calendar-month">Month Year</div>
+            <button type="button" class="calendar-nav" id="cal-next" aria-label="Next month">›</button>
+          </div>
+          <div class="calendar">
+            <div class="calendar-weekdays" aria-hidden="true">
+              <div class="calendar-weekday">Sun</div>
+              <div class="calendar-weekday">Mon</div>
+              <div class="calendar-weekday">Tue</div>
+              <div class="calendar-weekday">Wed</div>
+              <div class="calendar-weekday">Thu</div>
+              <div class="calendar-weekday">Fri</div>
+              <div class="calendar-weekday">Sat</div>
+            </div>
+            <div class="calendar-days" id="calendar-days" role="grid" aria-label="Date picker"></div>
+          </div>
+        </div>
+
+        <!-- STEP 2: Time -->
+        <div class="reveal" style="margin-bottom:var(--sp-8)">
+          <h2 class="text-2xl mb-4" style="font-weight:700;color:var(--clr-cream)">
+            <span class="text-gold">02</span> &nbsp; Select a Time
+          </h2>
+          <div id="time-slots" class="time-slots" role="group" aria-label="Available time slots">
+            <p style="color:var(--text-muted);font-size:var(--text-sm)">Please select a date first.</p>
+          </div>
+        </div>
+
+        <!-- STEP 3: Guests -->
+        <div class="reveal" style="margin-bottom:var(--sp-8)">
+          <h2 class="text-2xl mb-6" style="font-weight:700;color:var(--clr-cream)">
+            <span class="text-gold">03</span> &nbsp; Number of Guests
+          </h2>
+          <div class="stepper" role="group" aria-label="Guest count">
+            <button type="button" class="stepper-btn" id="guest-minus" aria-label="Decrease guests">−</button>
+            <div class="stepper-value" id="guest-value" aria-live="polite" aria-atomic="true">2</div>
+            <button type="button" class="stepper-btn" id="guest-plus" aria-label="Increase guests">+</button>
+          </div>
+          <p class="text-muted text-xs mt-3">For parties larger than 12, please call us directly.</p>
+        </div>
+
+        <!-- STEP 4: Seating -->
+        <div class="reveal" style="margin-bottom:var(--sp-8)">
+          <h2 class="text-2xl mb-6" style="font-weight:700;color:var(--clr-cream)">
+            <span class="text-gold">04</span> &nbsp; Seating Preference
+          </h2>
+          <div class="seating-toggle" role="group" aria-label="Seating preference">
+            <button type="button" class="btn btn--primary seating-btn active" data-seating="indoor" aria-pressed="true">
+              🏛️ Indoor
+            </button>
+            <button type="button" class="btn btn--ghost seating-btn" data-seating="outdoor" aria-pressed="false">
+              🌿 Outdoor Terrace
+            </button>
+            <button type="button" class="btn btn--ghost seating-btn" data-seating="private" aria-pressed="false">
+              🔒 Private Room
+            </button>
+          </div>
+        </div>
+
+        <!-- STEP 5: Occasion -->
+        <div class="reveal" style="margin-bottom:var(--sp-8)">
+          <h2 class="text-2xl mb-4" style="font-weight:700;color:var(--clr-cream)">
+            <span class="text-gold">05</span> &nbsp; Special Occasion
+          </h2>
+          <div class="form-group">
+            <label class="form-label" for="occasion-select">Celebrating something?</label>
+            <select class="form-select" id="occasion-select">
+              <option value="">No special occasion</option>
+              <option value="birthday">🎂 Birthday</option>
+              <option value="anniversary">💍 Anniversary</option>
+              <option value="proposal">💍 Marriage Proposal</option>
+              <option value="business">💼 Business Dinner</option>
+              <option value="date">❤️ Date Night</option>
+              <option value="graduation">🎓 Graduation</option>
+              <option value="other">🎉 Other Celebration</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- STEP 6: Personal Details -->
+        <div class="reveal" style="margin-bottom:var(--sp-10)">
+          <h2 class="text-2xl mb-6" style="font-weight:700;color:var(--clr-cream)">
+            <span class="text-gold">06</span> &nbsp; Your Details
+          </h2>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:var(--sp-4);margin-bottom:var(--sp-4)">
+            <div class="form-group">
+              <label class="form-label" for="res-first">First Name</label>
+              <input class="form-input" id="res-first" type="text" placeholder="John" required autocomplete="given-name">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="res-last">Last Name</label>
+              <input class="form-input" id="res-last" type="text" placeholder="Smith" required autocomplete="family-name">
+            </div>
+          </div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:var(--sp-4);margin-bottom:var(--sp-4)">
+            <div class="form-group">
+              <label class="form-label" for="res-email">Email Address</label>
+              <input class="form-input" id="res-email" type="email" placeholder="john@email.com" required autocomplete="email">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="res-phone">Phone Number</label>
+              <input class="form-input" id="res-phone" type="tel" placeholder="+1 (555) 000-0000" autocomplete="tel">
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="res-notes">Special Requests</label>
+            <textarea class="form-textarea" id="res-notes" placeholder="Allergies, dietary requirements, special arrangements…" rows="3"></textarea>
+          </div>
+        </div>
+
+        <div class="reveal">
+          <button type="submit" class="btn btn--primary btn--xl ripple-container" style="width:100%;justify-content:center">
+            ✅ Confirm Reservation
+          </button>
+          <p class="text-muted text-xs text-center mt-3">Free cancellation up to 2 hours before your reservation.</p>
+        </div>
+      </form>
+    </div>
+
+    <!-- RIGHT: SIDEBAR SUMMARY -->
+    <aside class="reservation-sidebar reveal-right">
+      <div class="res-summary">
+        <div class="res-summary-header">
+          <h2 class="res-summary-title">Reservation Summary</h2>
+        </div>
+        <div class="res-summary-body">
+          <div class="res-summary-row">
+            <div class="res-summary-icon">📅</div>
+            <div>
+              <div class="res-summary-label">Date</div>
+              <div class="res-summary-value" id="sum-date">—</div>
+            </div>
+          </div>
+          <div class="res-summary-row">
+            <div class="res-summary-icon">⏰</div>
+            <div>
+              <div class="res-summary-label">Time</div>
+              <div class="res-summary-value" id="sum-time">—</div>
+            </div>
+          </div>
+          <div class="res-summary-row">
+            <div class="res-summary-icon">👥</div>
+            <div>
+              <div class="res-summary-label">Guests</div>
+              <div class="res-summary-value" id="sum-guests">2 Guests</div>
+            </div>
+          </div>
+          <div class="res-summary-row">
+            <div class="res-summary-icon">🏛️</div>
+            <div>
+              <div class="res-summary-label">Seating</div>
+              <div class="res-summary-value" id="sum-seating">Indoor</div>
+            </div>
+          </div>
+          <div class="divider"></div>
+          <div style="background:rgba(200,169,106,0.06);border:1px solid var(--border-subtle);border-radius:var(--radius-md);padding:var(--sp-4)">
+            <div class="text-xs text-muted mb-2 font-ui" style="text-transform:uppercase;letter-spacing:0.10em;font-weight:600">Dining Hours</div>
+            <div class="text-sm text-secondary" style="line-height:1.8">
+              Mon–Fri: 12:00 PM – 10:00 PM<br>
+              Sat: 11:00 AM – 11:00 PM<br>
+              Sun: 11:00 AM – 9:00 PM
+            </div>
+          </div>
+          <div style="background:rgba(92,107,58,0.08);border:1px solid rgba(92,107,58,0.25);border-radius:var(--radius-md);padding:var(--sp-4)">
+            <div class="text-xs text-muted mb-2 font-ui" style="text-transform:uppercase;letter-spacing:0.10em;font-weight:600;color:var(--clr-olive-light)">Why Reserve?</div>
+            <ul style="list-style:none;display:flex;flex-direction:column;gap:var(--sp-2)">
+              <li class="text-sm text-secondary" style="display:flex;gap:var(--sp-2)"><span>✓</span> Priority seating guaranteed</li>
+              <li class="text-sm text-secondary" style="display:flex;gap:var(--sp-2)"><span>✓</span> Complimentary amuse-bouche</li>
+              <li class="text-sm text-secondary" style="display:flex;gap:var(--sp-2)"><span>✓</span> Special occasion arrangements</li>
+              <li class="text-sm text-secondary" style="display:flex;gap:var(--sp-2)"><span>✓</span> Free cancellation policy</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Award strip -->
+      <div class="card" style="margin-top:var(--sp-4);padding:var(--sp-5);text-align:center">
+        <div style="font-size:2rem;margin-bottom:var(--sp-2)">🌟</div>
+        <div class="text-sm font-ui fw-600 text-gold" style="text-transform:uppercase;letter-spacing:0.10em">Michelin Recommended</div>
+        <div class="text-xs text-muted mt-1">Listed in the 2024 Michelin Guide</div>
+      </div>
+    </aside>
+  </div>
+</div>
+</main>
+
+<!-- CONFIRMATION MODAL -->
+<div class="confirm-overlay" id="confirm-modal" role="dialog" aria-modal="true" aria-label="Reservation confirmed">
+  <div class="confirm-modal">
+    <div class="confirm-icon">🎉</div>
+    <h2 class="confirm-title">You're all set!</h2>
+    <p class="confirm-subtitle">Your reservation at Aurelia has been confirmed.</p>
+    <div class="confirm-details">
+      <div class="confirm-detail-row">
+        <span class="confirm-detail-label">📅 Date</span>
+        <span class="confirm-detail-value" id="confirm-date">—</span>
+      </div>
+      <div class="confirm-detail-row">
+        <span class="confirm-detail-label">⏰ Time</span>
+        <span class="confirm-detail-value" id="confirm-time">—</span>
+      </div>
+      <div class="confirm-detail-row">
+        <span class="confirm-detail-label">👥 Guests</span>
+        <span class="confirm-detail-value" id="confirm-guests">—</span>
+      </div>
+      <div class="confirm-detail-row">
+        <span class="confirm-detail-label">🏛️ Seating</span>
+        <span class="confirm-detail-value" id="confirm-seating">—</span>
+      </div>
+    </div>
+    <p class="text-secondary text-sm mb-6">A confirmation email has been sent. We look forward to welcoming you!</p>
+    <button class="btn btn--primary btn--lg ripple-container" id="confirm-close" style="width:100%;justify-content:center">
+      ✨ Wonderful, thank you!
+    </button>
+  </div>
+</div>
+
+<div class="cart-overlay" role="presentation"></div>
+<aside class="cart-drawer" role="complementary" aria-label="Shopping cart">
+  <div class="cart-header"><h2 class="cart-title">Your Order 🛒</h2><button class="cart-close" aria-label="Close cart">✕</button></div>
+  <div class="cart-empty" style="display:flex"><div class="cart-empty-icon">🍽️</div><div class="cart-empty-text">Your cart is empty</div></div>
+  <div class="cart-items" role="list"></div>
+  <div class="cart-coupon"><input type="text" placeholder="Promo code" aria-label="Promo code"><button class="btn btn--outline-gold btn--sm">Apply</button></div>
+  <div class="cart-totals">
+    <div class="cart-total-row"><span>Subtotal</span><span class="total-subtotal">$0.00</span></div>
+    <div class="cart-total-row"><span>Discount</span><span class="total-discount">—</span></div>
+    <div class="cart-total-row"><span>Delivery</span><span class="total-delivery">—</span></div>
+    <div class="cart-total-row"><span>Tax</span><span class="total-tax">—</span></div>
+    <div class="cart-total-row grand"><span>Total</span><span class="total-grand total-value">$0.00</span></div>
+  </div>
+  <div class="cart-checkout-btn"><a href="order.html" class="btn btn--primary" style="width:100%;justify-content:center">Proceed to Checkout →</a></div>
+</aside>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-bottom" style="padding-top:var(--sp-8)">
+      <p class="footer-bottom-text">© 2026 Aurelia Fine Dining. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="index.html" class="footer-bottom-link">Home</a>
+        <a href="menu.html" class="footer-bottom-link">Menu</a>
+        <a href="contact.html" class="footer-bottom-link">Contact</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div class="toast-container" aria-live="polite"></div>
+
+<script src="js/core.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/reservation.js"></script>
+</body>
+</html>

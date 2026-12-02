@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Latest Offers — Aurelia Fine Dining</title>
+  <meta name="description" content="Exclusive dining offers, seasonal promotions, coupon codes, loyalty rewards, and limited-time deals at Aurelia Restaurant.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="css/design-system.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+<div id="page-loader"><div class="loader-logo">Aurelia</div><div class="loader-bar-track"><div class="loader-bar"></div></div></div>
+<div class="scroll-progress"></div>
+<div class="mouse-glow" aria-hidden="true"></div>
+
+<header id="navbar" class="navbar transparent">
+  <nav class="container nav-inner">
+    <a href="index.html" class="nav-logo"><div class="nav-logo-mark">A</div><div class="nav-logo-text">Aurelia <span>Fine Dining</span></div></a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="about.html" class="nav-link">About</a></li>
+      <li><a href="menu.html" class="nav-link">Menu</a></li>
+      <li><a href="reservation.html" class="nav-link">Reserve</a></li>
+      <li><a href="offers.html" class="nav-link active" aria-current="page">Offers</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="nav-cart-btn ripple-container" aria-label="Open cart">🛒<span class="cart-count" style="display:none">0</span></button>
+      <a href="reservation.html" class="btn btn--primary btn--sm hide-mobile">Book a Table</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation"><span class="hamburger-line"></span><span class="hamburger-line"></span><span class="hamburger-line"></span></button>
+    </div>
+  </nav>
+</header>
+<nav id="mobile-nav" class="mobile-nav">
+  <a href="index.html" class="mobile-nav-link">Home <span>→</span></a>
+  <a href="about.html" class="mobile-nav-link">About <span>→</span></a>
+  <a href="menu.html" class="mobile-nav-link">Menu <span>→</span></a>
+  <a href="reservation.html" class="mobile-nav-link">Reserve <span>→</span></a>
+  <a href="offers.html" class="mobile-nav-link">Offers <span>→</span></a>
+</nav>
+
+<main style="padding-top:calc(var(--nav-height) + var(--sp-12));padding-bottom:var(--sp-24)">
+
+<!-- HERO -->
+<section class="container offers-hero" style="margin-bottom:var(--sp-16)" aria-label="Offers page header">
+  <div class="text-center reveal">
+    <div class="section-label mb-4">Exclusive Deals · Members Only</div>
+    <h1 class="text-5xl mb-4">Savour More, <span class="gradient-text">Spend Less</span></h1>
+    <p class="text-secondary text-lg" style="max-width:55ch;margin:0 auto;line-height:1.8">
+      Limited-time offers, seasonal menus, coupon codes, loyalty rewards, 
+      and exclusive member benefits — because our guests deserve the very best.
+    </p>
+  </div>
+</section>
+
+<!-- FEATURED OFFER (large card) -->
+<section class="container" style="margin-bottom:var(--sp-12)" aria-label="Featured offer">
+  <div class="offer-card reveal" style="min-height:320px;justify-content:space-between;flex-direction:row;align-items:center;gap:var(--sp-8);padding:var(--sp-10)">
+    <div class="offer-card-bg">
+      <img src="https://images.unsplash.com/photo-1576402187878-974f70c890a5?w=1200&q=80" alt="">
+    </div>
+    <div>
+      <span class="badge badge--gold animate-pulse" style="margin-bottom:var(--sp-4);display:inline-flex">🔥 Ends in 3 days</span>
+      <h2 class="text-4xl mb-3" style="color:var(--clr-cream)">Chef's 7-Course<br><span class="gradient-text">Tasting Menu</span></h2>
+      <p class="text-secondary" style="max-width:45ch;line-height:1.75;margin-bottom:var(--sp-6)">
+        The ultimate Aurelia experience — seven courses of seasonal masterpieces, each paired with a sommelier-selected wine. Available Friday & Saturday evenings.
+      </p>
+      <div style="display:flex;align-items:center;gap:var(--sp-5)">
+        <div>
+          <div class="text-muted text-sm" style="text-decoration:line-through">$185 per person</div>
+          <div class="gradient-text fw-800 font-heading text-3xl">$148</div>
+        </div>
+        <a href="reservation.html" class="btn btn--primary btn--lg ripple-container">Reserve Now →</a>
+      </div>
+    </div>
+    <!-- Countdown timer -->
+    <div style="flex-shrink:0">
+      <div class="text-xs font-ui fw-700 text-gold mb-3" style="text-transform:uppercase;letter-spacing:0.12em">Offer expires in</div>
+      <div class="offer-timer" id="countdown-1" role="timer" aria-live="polite">
+        <div class="timer-block"><div class="timer-value" id="t1-days">02</div><div class="timer-label">Days</div></div>
+        <div class="timer-sep">:</div>
+        <div class="timer-block"><div class="timer-value" id="t1-hrs">14</div><div class="timer-label">Hrs</div></div>
+        <div class="timer-sep">:</div>
+        <div class="timer-block"><div class="timer-value" id="t1-min">30</div><div class="timer-label">Min</div></div>
+        <div class="timer-sep">:</div>
+        <div class="timer-block"><div class="timer-value" id="t1-sec">00</div><div class="timer-label">Sec</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OFFER CARDS GRID -->
+<section class="container" aria-label="All offers">
+  <div class="section-header reveal" style="margin-bottom:var(--sp-8)">
+    <div class="section-label">Current Promotions</div>
+    <h2 class="text-3xl">All Active Offers</h2>
+  </div>
+
+  <div class="offers-grid reveal-stagger">
+    <!-- Offer 1 -->
+    <div class="offer-card" style="min-height:280px">
+      <div class="offer-card-bg">
+        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80" alt="">
+      </div>
+      <span class="badge badge--wine">Weekday Only</span>
+      <h3 class="text-2xl fw-700 font-heading text-cream">Midweek Date Night</h3>
+      <p class="text-secondary text-sm" style="max-width:35ch;line-height:1.7">Book for 2 on Tuesday–Thursday and receive a complimentary bottle of house wine.</p>
+      <div class="offer-timer" id="countdown-2">
+        <div class="timer-block"><div class="timer-value" id="t2-days">05</div><div class="timer-label">Days</div></div>
+        <div class="timer-sep">:</div>
+        <div class="timer-block"><div class="timer-value" id="t2-hrs">08</div><div class="timer-label">Hrs</div></div>
+        <div class="timer-sep">:</div>
+        <div class="timer-block"><div class="timer-value" id="t2-min">00</div><div class="timer-label">Min</div></div>
+      </div>
+      <a href="reservation.html" class="btn btn--outline btn--sm" style="align-self:flex-start">Book Now →</a>
+    </div>
+
+    <!-- Offer 2 -->
+    <div class="offer-card" style="min-height:280px">
+      <div class="offer-card-bg">
+        <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=800&q=80" alt="">
+      </div>
+      <span class="badge badge--olive">Family Weekend</span>
+      <h3 class="text-2xl fw-700 font-heading text-cream">Sunday Brunch</h3>
+      <p class="text-secondary text-sm" style="max-width:35ch;line-height:1.7">Every Sunday 11 AM – 3 PM. Kids under 10 eat free. Bottomless Prosecco available.</p>
+      <div class="text-cream fw-800 font-heading text-3xl">$45 <span class="text-muted fw-400 text-md font-body">/ person</span></div>
+      <a href="reservation.html" class="btn btn--outline btn--sm" style="align-self:flex-start">Reserve →</a>
+    </div>
+
+    <!-- Offer 3 -->
+    <div class="offer-card" style="min-height:280px">
+      <div class="offer-card-bg">
+        <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=800&q=80" alt="">
+      </div>
+      <span class="badge badge--burnt">Seasonal</span>
+      <h3 class="text-2xl fw-700 font-heading text-cream">Summer Terrace Menu</h3>
+      <p class="text-secondary text-sm" style="max-width:35ch;line-height:1.7">Al-fresco dining on the garden terrace with a special lighter menu and signature cocktails.</p>
+      <a href="menu.html" class="btn btn--outline btn--sm" style="align-self:flex-start">View Menu →</a>
+    </div>
+
+    <!-- Offer 4 -->
+    <div class="offer-card" style="min-height:280px">
+      <div class="offer-card-bg">
+        <img src="https://images.unsplash.com/photo-1529042410759-befb1204b468?w=800&q=80" alt="">
+      </div>
+      <span class="badge badge--gold">Order Online</span>
+      <h3 class="text-2xl fw-700 font-heading text-cream">First Order Free Delivery</h3>
+      <p class="text-secondary text-sm" style="max-width:35ch;line-height:1.7">Your first online order gets free delivery, no minimum order required. Use code WELCOME20 for 20% off too.</p>
+      <a href="order.html" class="btn btn--outline btn--sm" style="align-self:flex-start">Order Now →</a>
+    </div>
+  </div>
+</section>
+
+<!-- COUPON CODES -->
+<section class="container" style="margin-top:var(--sp-16)" aria-label="Coupon codes">
+  <div class="section-header centered reveal">
+    <div class="section-label">Instant Savings</div>
+    <h2>Coupon Codes</h2>
+    <p>Click any code to copy it instantly. Redeem at checkout online or show to your server.</p>
+  </div>
+
+  <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:var(--sp-5)" class="reveal-stagger">
+    <div class="coupon-card" onclick="copyCoupon('WELCOME20', this)" role="button" tabindex="0" aria-label="Copy coupon code WELCOME20 for 20% off first order">
+      <div>
+        <div class="coupon-code">WELCOME20</div>
+        <div class="coupon-desc">20% off your first order</div>
+      </div>
+      <button class="btn btn--outline-gold btn--sm coupon-copy-btn">📋 Copy</button>
+    </div>
+    <div class="coupon-card" onclick="copyCoupon('GOLD15', this)" role="button" tabindex="0" aria-label="Copy coupon code GOLD15">
+      <div>
+        <div class="coupon-code">GOLD15</div>
+        <div class="coupon-desc">15% off orders over $60</div>
+      </div>
+      <button class="btn btn--outline-gold btn--sm coupon-copy-btn">📋 Copy</button>
+    </div>
+    <div class="coupon-card" onclick="copyCoupon('DINE10', this)" role="button" tabindex="0" aria-label="Copy coupon code DINE10">
+      <div>
+        <div class="coupon-code">DINE10</div>
+        <div class="coupon-desc">10% off dine-in orders</div>
+      </div>
+      <button class="btn btn--outline-gold btn--sm coupon-copy-btn">📋 Copy</button>
+    </div>
+    <div class="coupon-card" onclick="copyCoupon('TASTE20', this)" role="button" tabindex="0" aria-label="Copy coupon code TASTE20">
+      <div>
+        <div class="coupon-code">TASTE20</div>
+        <div class="coupon-desc">20% off tasting menu</div>
+      </div>
+      <button class="btn btn--outline-gold btn--sm coupon-copy-btn">📋 Copy</button>
+    </div>
+  </div>
+</section>
+
+<!-- LOYALTY PROGRAM -->
+<section class="container" style="margin-top:var(--sp-16)" aria-label="Loyalty program">
+  <div class="loyalty-card reveal">
+    <div style="display:grid;grid-template-columns:1fr auto;gap:var(--sp-8);align-items:start;flex-wrap:wrap">
+      <div>
+        <div class="section-label mb-4">Aurelia Loyalty</div>
+        <h2 class="text-3xl mb-3">Golden Guest Programme</h2>
+        <p class="text-secondary" style="max-width:55ch;line-height:1.75;margin-bottom:var(--sp-6)">
+          Earn 1 point per $1 spent. Redeem 100 points for $10 off your next visit. 
+          Members unlock exclusive early access to seasonal menus, priority reservations, and birthday privileges.
+        </p>
+        <div style="margin-bottom:var(--sp-4)">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:var(--sp-2)">
+            <div class="text-sm font-ui fw-600 text-secondary">Progress to Gold Tier</div>
+            <div class="text-gold fw-700 font-ui text-sm">640 / 1000 pts</div>
+          </div>
+          <div class="loyalty-progress-track">
+            <div class="loyalty-progress-fill" style="width:0%" id="loyalty-bar"></div>
+          </div>
+          <div style="display:flex;justify-content:space-between;margin-top:var(--sp-1)">
+            <div class="text-xs text-muted">Silver</div>
+            <div class="text-xs text-gold">Gold (360 pts away)</div>
+          </div>
+        </div>
+        <div style="display:flex;gap:var(--sp-4);flex-wrap:wrap">
+          <a href="reservation.html" class="btn btn--primary ripple-container">Earn Points →</a>
+          <button class="btn btn--ghost" onclick="window.showToast('Loyalty app coming soon!', 'info')">Download App</button>
+        </div>
+      </div>
+      <div style="text-align:center;padding:var(--sp-6);background:rgba(200,169,106,0.08);border:1px solid var(--border-medium);border-radius:var(--radius-xl);min-width:180px">
+        <div style="font-size:3.5rem;margin-bottom:var(--sp-3)">👑</div>
+        <div class="text-gold fw-700 font-ui text-xs mb-1" style="text-transform:uppercase;letter-spacing:0.12em">Your Status</div>
+        <div class="text-cream fw-800 font-heading text-2xl">Silver</div>
+        <div class="text-muted text-xs mt-1">640 lifetime points</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REFERRAL -->
+<section class="container" style="margin-top:var(--sp-12);margin-bottom:var(--sp-8)" aria-label="Referral offer">
+  <div class="card card-body reveal" style="background:linear-gradient(135deg,rgba(200,169,106,0.08) 0%,rgba(200,169,106,0.03) 100%);border-color:var(--border-medium);text-align:center;padding:var(--sp-10)">
+    <div style="font-size:3rem;margin-bottom:var(--sp-4)">🎁</div>
+    <h2 class="text-3xl mb-3">Refer a Friend, Dine for Free</h2>
+    <p class="text-secondary" style="max-width:52ch;margin:0 auto var(--sp-6);line-height:1.8">
+      When you refer a friend who makes their first reservation, you both receive a 
+      complimentary appetiser on your next visit. No limit on how many friends you can refer!
+    </p>
+    <div style="display:flex;gap:var(--sp-4);justify-content:center;flex-wrap:wrap">
+      <button class="btn btn--primary btn--lg ripple-container" onclick="window.showToast('Referral link copied! 🎉', 'success')">
+        Share My Referral Link
+      </button>
+      <a href="reservation.html" class="btn btn--outline btn--lg">Book a Table</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-bottom" style="padding-top:var(--sp-6)">
+      <p class="footer-bottom-text">© 2026 Aurelia Fine Dining. All  reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="index.html" class="footer-bottom-link">Home</a>
+        <a href="menu.html" class="footer-bottom-link">Menu</a>
+        <a href="contact.html" class="footer-bottom-link">Contact</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div class="cart-overlay" role="presentation"></div>
+<aside class="cart-drawer" role="complementary" aria-label="Shopping cart">
+  <div class="cart-header"><h2 class="cart-title">Your Order 🛒</h2><button class="cart-close" aria-label="Close cart">✕</button></div>
+  <div class="cart-empty" style="display:flex"><div class="cart-empty-icon">🍽️</div><div class="cart-empty-text">Your cart is empty</div><a href="menu.html" class="btn btn--primary mt-4">Browse Menu →</a></div>
+  <div class="cart-items" role="list"></div>
+  <div class="cart-coupon"><input type="text" placeholder="Promo code" aria-label="Promo code"><button class="btn btn--outline-gold btn--sm">Apply</button></div>
+  <div class="cart-totals">
+    <div class="cart-total-row"><span>Subtotal</span><span class="total-subtotal">$0.00</span></div>
+    <div class="cart-total-row"><span>Discount</span><span class="total-discount">—</span></div>
+    <div class="cart-total-row"><span>Delivery</span><span class="total-delivery">—</span></div>
+    <div class="cart-total-row"><span>Tax</span><span class="total-tax">—</span></div>
+    <div class="cart-total-row grand"><span>Total</span><span class="total-grand total-value">$0.00</span></div>
+  </div>
+  <div class="cart-checkout-btn"><a href="order.html" class="btn btn--primary" style="width:100%;justify-content:center">Proceed to Checkout →</a></div>
+</aside>
+<div class="toast-container" aria-live="polite"></div>
+
+<script src="js/core.js"></script>
+<script src="js/cart.js"></script>
+<script>
+// Coupon copy
+function copyCoupon(code, el) {
+  navigator.clipboard.writeText(code).then(() => {
+    window.showToast?.(`Code "${code}" copied! 🎉`, 'success');
+    const btn = el.querySelector('.coupon-copy-btn');
+    if (btn) { btn.textContent = '✅ Copied!'; setTimeout(() => btn.textContent = '📋 Copy', 2500); }
+  });
+}
+
+// Countdown timer
+function startCountdown(target, ids) {
+  const end = new Date(Date.now() + target * 1000);
+  const tick = () => {
+    const diff = Math.max(0, Math.floor((end - Date.now()) / 1000));
+    const d = Math.floor(diff / 86400);
+    const h = Math.floor((diff % 86400) / 3600);
+    const m = Math.floor((diff % 3600) / 60);
+    const s = diff % 60;
+    const fmt = n => String(n).padStart(2, '0');
+    if (ids.d) document.getElementById(ids.d).textContent = fmt(d);
+    if (ids.h) document.getElementById(ids.h).textContent = fmt(h);
+    if (ids.m) document.getElementById(ids.m).textContent = fmt(m);
+    if (ids.s) document.getElementById(ids.s).textContent = fmt(s);
+  };
+  tick();
+  setInterval(tick, 1000);
+}
+
+startCountdown(2.5 * 86400, { d:'t1-days', h:'t1-hrs', m:'t1-min', s:'t1-sec' });
+startCountdown(5 * 86400 + 8 * 3600, { d:'t2-days', h:'t2-hrs', m:'t2-min' });
+
+// Loyalty bar animation
+const loyaltyBar = document.getElementById('loyalty-bar');
+const loyaltyObserver = new IntersectionObserver(([entry]) => {
+  if (entry.isIntersecting) {
+    setTimeout(() => { if (loyaltyBar) loyaltyBar.style.width = '64%'; }, 200);
+    loyaltyObserver.disconnect();
+  }
+}, { threshold: 0.5 });
+if (loyaltyBar) loyaltyObserver.observe(loyaltyBar);
+</script>
+</body>
+</html>
