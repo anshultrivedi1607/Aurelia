@@ -8,7 +8,7 @@ window.addEventListener('load', () => {
       loader.classList.add('hidden');
       document.body.style.overflow = '';
     }
-  }, 800);
+  }, 350);
 });
 
 // Prevent flash before load
@@ -154,17 +154,22 @@ const toastContainer = document.querySelector('.toast-container');
 
 function showToast(message, type = 'info', duration = 3500) {
   if (!toastContainer) return;
-  
-  const icons = { success: '✅', error: '❌', info: '🍽️', warning: '⚠️' };
+
+  const icons = {
+    success: '<svg class="icon-svg icon-svg--md" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>',
+    error:   '<svg class="icon-svg icon-svg--md" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6M9 9l6 6"/></svg>',
+    info:    '<svg class="icon-svg icon-svg--md" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>',
+    warning: '<svg class="icon-svg icon-svg--md" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><path d="M12 9v4M12 17h.01"/></svg>',
+  };
   const toast = document.createElement('div');
   toast.className = `toast toast--${type}`;
   toast.innerHTML = `
     <span class="toast-icon">${icons[type] || icons.info}</span>
     <span>${message}</span>
   `;
-  
+
   toastContainer.appendChild(toast);
-  
+
   setTimeout(() => {
     toast.classList.add('dismissing');
     toast.addEventListener('animationend', () => toast.remove());
@@ -245,8 +250,27 @@ document.querySelectorAll('.menu-card-favorite').forEach(btn => {
     btn.classList.toggle('liked');
     const isLiked = btn.classList.contains('liked');
     btn.setAttribute('aria-label', isLiked ? 'Remove from favorites' : 'Add to favorites');
-    btn.textContent = isLiked ? '❤️' : '🤍';
-    if (isLiked) showToast('Added to favorites!', 'success', 2500);
+    btn.setAttribute('aria-pressed', String(isLiked));
+    if (isLiked) showToast('Added to favorites', 'success', 2500);
+  });
+});
+
+// NEWSLETTER SIGN-UP
+document.querySelectorAll('.footer-newsletter').forEach(box => {
+  const input = box.querySelector('input[type="email"]');
+  const btn = box.querySelector('button');
+  const submitNewsletter = () => {
+    const email = input?.value.trim() || '';
+    if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      showToast('Please enter a valid email address', 'error');
+      return;
+    }
+    input.value = '';
+    showToast('Thank you for subscribing to Aurelia updates', 'success');
+  };
+  btn?.addEventListener('click', submitNewsletter);
+  input?.addEventListener('keydown', e => {
+    if (e.key === 'Enter') { e.preventDefault(); submitNewsletter(); }
   });
 });
 
@@ -271,7 +295,7 @@ if ('IntersectionObserver' in window) {
 // KEYBOARD NAVIGATION
 document.addEventListener('keydown', e => {
   if (e.key === 'Escape') {
-    document.querySelectorAll('.modal-overlay.open, .cart-overlay.open, .lightbox-overlay.open').forEach(el => {
+    document.querySelectorAll('.modal-overlay.open, .cart-overlay.open, .lightbox-overlay.open, .confirm-overlay.open').forEach(el => {
       el.classList.remove('open');
     });
     document.querySelectorAll('.cart-drawer.open').forEach(el => el.classList.remove('open'));

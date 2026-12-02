@@ -133,7 +133,7 @@ function renderTimeSlots() {
     if (unavailable) cls += ' unavailable';
     if (selected) cls += ' selected';
 
-    return `<button class="${cls}" 
+    return `<button type="button" class="${cls}" 
       ${unavailable ? 'disabled aria-disabled="true"' : ''}
       aria-pressed="${selected}"
       aria-label="${slot}${unavailable ? ' - fully booked' : ''}"
@@ -204,12 +204,39 @@ function updateSummary() {
 resForm?.addEventListener('submit', e => {
   e.preventDefault();
 
+  const firstName = document.getElementById('res-first')?.value.trim() || '';
+  const lastName  = document.getElementById('res-last')?.value.trim() || '';
+  const email     = document.getElementById('res-email')?.value.trim() || '';
+
   if (!resState.selectedDate) {
     window.showToast?.('Please select a date', 'error'); return;
   }
   if (!resState.selectedTime) {
     window.showToast?.('Please select a time slot', 'error'); return;
   }
+  if (!firstName || !lastName) {
+    window.showToast?.('Please enter your first and last name', 'error'); return;
+  }
+  if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+    window.showToast?.('Please enter a valid email address', 'error'); return;
+  }
+
+  // Persist reservation locally
+  try {
+    const saved = JSON.parse(localStorage.getItem('aurelia_reservations')) || [];
+    saved.push({
+      id: 'RES-' + String(Math.floor(1000 + Math.random() * 9000)),
+      name: `${firstName} ${lastName}`,
+      email,
+      date: resState.selectedDate.toISOString(),
+      time: resState.selectedTime,
+      guests: resState.guests,
+      seating: resState.seating,
+      occasion: resState.occasion,
+      createdAt: new Date().toISOString()
+    });
+    localStorage.setItem('aurelia_reservations', JSON.stringify(saved));
+  } catch { /* ignore storage errors */ }
 
   // Show confirmation
   if (confirmDate) confirmDate.textContent = resState.selectedDate.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' });
@@ -220,7 +247,6 @@ resForm?.addEventListener('submit', e => {
   if (confirmModal) {
     confirmModal.classList.add('open');
     document.body.style.overflow = 'hidden';
-    // Trigger confetti-like animation
     triggerConfetti();
   }
 });

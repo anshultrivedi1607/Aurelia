@@ -28,9 +28,9 @@
       <li><a href="offers.html" class="nav-link active" aria-current="page">Offers</a></li>
     </ul>
     <div class="nav-actions">
-      <button class="nav-cart-btn ripple-container" aria-label="Open cart">🛒<span class="cart-count" style="display:none">0</span></button>
+      <button type="button" class="nav-cart-btn ripple-container" aria-label="Open order bag"><svg class="icon-svg icon-svg--md" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg><span class="cart-count" style="display:none">0</span></button>
       <a href="reservation.html" class="btn btn--primary btn--sm hide-mobile">Book a Table</a>
-      <button class="hamburger" id="hamburger" aria-label="Toggle navigation"><span class="hamburger-line"></span><span class="hamburger-line"></span><span class="hamburger-line"></span></button>
+      <button type="button" class="hamburger" id="hamburger" aria-label="Toggle navigation"><span class="hamburger-line"></span><span class="hamburger-line"></span><span class="hamburger-line"></span></button>
     </div>
   </nav>
 </header>
@@ -58,12 +58,12 @@
 
 <!-- FEATURED OFFER (large card) -->
 <section class="container" style="margin-bottom:var(--sp-12)" aria-label="Featured offer">
-  <div class="offer-card reveal" style="min-height:320px;justify-content:space-between;flex-direction:row;align-items:center;gap:var(--sp-8);padding:var(--sp-10)">
+  <div class="offer-card offer-card--featured reveal">
     <div class="offer-card-bg">
       <img src="https://images.unsplash.com/photo-1576402187878-974f70c890a5?w=1200&q=80" alt="">
     </div>
     <div>
-      <span class="badge badge--gold animate-pulse" style="margin-bottom:var(--sp-4);display:inline-flex">🔥 Ends in 3 days</span>
+      <span class="badge badge--gold animate-pulse" style="margin-bottom:var(--sp-4);display:inline-flex">Ends in 3 days</span>
       <h2 class="text-4xl mb-3" style="color:var(--clr-cream)">Chef's 7-Course<br><span class="gradient-text">Tasting Menu</span></h2>
       <p class="text-secondary" style="max-width:45ch;line-height:1.75;margin-bottom:var(--sp-6)">
         The ultimate Aurelia experience — seven courses of seasonal masterpieces, each paired with a sommelier-selected wine. Available Friday & Saturday evenings.
@@ -149,7 +149,7 @@
       <span class="badge badge--gold">Order Online</span>
       <h3 class="text-2xl fw-700 font-heading text-cream">First Order Free Delivery</h3>
       <p class="text-secondary text-sm" style="max-width:35ch;line-height:1.7">Your first online order gets free delivery, no minimum order required. Use code WELCOME20 for 20% off too.</p>
-      <a href="order.html" class="btn btn--outline btn--sm" style="align-self:flex-start">Order Now →</a>
+      <a href="menu.html" class="btn btn--outline btn--sm" style="align-self:flex-start">Explore Menu →</a>
     </div>
   </div>
 </section>
@@ -159,7 +159,7 @@
   <div class="section-header centered reveal">
     <div class="section-label">Instant Savings</div>
     <h2>Coupon Codes</h2>
-    <p>Click any code to copy it instantly. Redeem at checkout online or show to your server.</p>
+    <p>Click any code to copy it instantly. Redeem in your order bag online or show to your server.</p>
   </div>
 
   <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:var(--sp-5)" class="reveal-stagger">
@@ -168,28 +168,28 @@
         <div class="coupon-code">WELCOME20</div>
         <div class="coupon-desc">20% off your first order</div>
       </div>
-      <button class="btn btn--outline-gold btn--sm coupon-copy-btn">📋 Copy</button>
+      <button type="button" class="btn btn--outline-gold btn--sm coupon-copy-btn"><svg class="icon-svg icon-svg--sm" viewBox="0 0 24 24" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg> Copy</button>
     </div>
     <div class="coupon-card" onclick="copyCoupon('GOLD15', this)" role="button" tabindex="0" aria-label="Copy coupon code GOLD15">
       <div>
         <div class="coupon-code">GOLD15</div>
         <div class="coupon-desc">15% off orders over $60</div>
       </div>
-      <button class="btn btn--outline-gold btn--sm coupon-copy-btn">📋 Copy</button>
+      <button type="button" class="btn btn--outline-gold btn--sm coupon-copy-btn"><svg class="icon-svg icon-svg--sm" viewBox="0 0 24 24" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg> Copy</button>
     </div>
     <div class="coupon-card" onclick="copyCoupon('DINE10', this)" role="button" tabindex="0" aria-label="Copy coupon code DINE10">
       <div>
         <div class="coupon-code">DINE10</div>
         <div class="coupon-desc">10% off dine-in orders</div>
       </div>
-      <button class="btn btn--outline-gold btn--sm coupon-copy-btn">📋 Copy</button>
+      <button type="button" class="btn btn--outline-gold btn--sm coupon-copy-btn"><svg class="icon-svg icon-svg--sm" viewBox="0 0 24 24" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg> Copy</button>
     </div>
     <div class="coupon-card" onclick="copyCoupon('TASTE20', this)" role="button" tabindex="0" aria-label="Copy coupon code TASTE20">
       <div>
         <div class="coupon-code">TASTE20</div>
         <div class="coupon-desc">20% off tasting menu</div>
       </div>
-      <button class="btn btn--outline-gold btn--sm coupon-copy-btn">📋 Copy</button>
+      <button type="button" class="btn btn--outline-gold btn--sm coupon-copy-btn"><svg class="icon-svg icon-svg--sm" viewBox="0 0 24 24" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg> Copy</button>
     </div>
   </div>
 </section>
@@ -197,7 +197,7 @@
 <!-- LOYALTY PROGRAM -->
 <section class="container" style="margin-top:var(--sp-16)" aria-label="Loyalty program">
   <div class="loyalty-card reveal">
-    <div style="display:grid;grid-template-columns:1fr auto;gap:var(--sp-8);align-items:start;flex-wrap:wrap">
+    <div class="loyalty-grid">
       <div>
         <div class="section-label mb-4">Aurelia Loyalty</div>
         <h2 class="text-3xl mb-3">Golden Guest Programme</h2>
@@ -220,11 +220,11 @@
         </div>
         <div style="display:flex;gap:var(--sp-4);flex-wrap:wrap">
           <a href="reservation.html" class="btn btn--primary ripple-container">Earn Points →</a>
-          <button class="btn btn--ghost" onclick="window.showToast('Loyalty app coming soon!', 'info')">Download App</button>
+          <button type="button" class="btn btn--ghost" onclick="window.showToast('Loyalty app coming soon', 'info')">Download App</button>
         </div>
       </div>
       <div style="text-align:center;padding:var(--sp-6);background:rgba(200,169,106,0.08);border:1px solid var(--border-medium);border-radius:var(--radius-xl);min-width:180px">
-        <div style="font-size:3.5rem;margin-bottom:var(--sp-3)">👑</div>
+        <div style="margin-bottom:var(--sp-3);color:var(--clr-gold)"><svg class="icon-svg icon-svg--xl" viewBox="0 0 24 24" aria-hidden="true"><path d="m2 4 3 12h14l3-12-6 7-4-7-4 7-6-7zm3 16h14"/></svg></div>
         <div class="text-gold fw-700 font-ui text-xs mb-1" style="text-transform:uppercase;letter-spacing:0.12em">Your Status</div>
         <div class="text-cream fw-800 font-heading text-2xl">Silver</div>
         <div class="text-muted text-xs mt-1">640 lifetime points</div>
@@ -236,14 +236,14 @@
 <!-- REFERRAL -->
 <section class="container" style="margin-top:var(--sp-12);margin-bottom:var(--sp-8)" aria-label="Referral offer">
   <div class="card card-body reveal" style="background:linear-gradient(135deg,rgba(200,169,106,0.08) 0%,rgba(200,169,106,0.03) 100%);border-color:var(--border-medium);text-align:center;padding:var(--sp-10)">
-    <div style="font-size:3rem;margin-bottom:var(--sp-4)">🎁</div>
+    <div style="margin-bottom:var(--sp-4);color:var(--clr-gold)"><svg class="icon-svg icon-svg--xl" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></svg></div>
     <h2 class="text-3xl mb-3">Refer a Friend, Dine for Free</h2>
     <p class="text-secondary" style="max-width:52ch;margin:0 auto var(--sp-6);line-height:1.8">
       When you refer a friend who makes their first reservation, you both receive a 
       complimentary appetiser on your next visit. No limit on how many friends you can refer!
     </p>
     <div style="display:flex;gap:var(--sp-4);justify-content:center;flex-wrap:wrap">
-      <button class="btn btn--primary btn--lg ripple-container" onclick="window.showToast('Referral link copied! 🎉', 'success')">
+      <button type="button" class="btn btn--primary btn--lg ripple-container" onclick="window.showToast('Referral link copied to clipboard', 'success')">
         Share My Referral Link
       </button>
       <a href="reservation.html" class="btn btn--outline btn--lg">Book a Table</a>
@@ -257,11 +257,12 @@
 <footer class="footer">
   <div class="container">
     <div class="footer-bottom" style="padding-top:var(--sp-6)">
-      <p class="footer-bottom-text">© 2026 Aurelia Fine Dining. All  reserved.</p>
+      <p class="footer-bottom-text">© 2026 Aurelia Fine Dining. All rights reserved.</p>
       <div class="footer-bottom-links">
         <a href="index.html" class="footer-bottom-link">Home</a>
+        <a href="about.html" class="footer-bottom-link">About</a>
         <a href="menu.html" class="footer-bottom-link">Menu</a>
-        <a href="contact.html" class="footer-bottom-link">Contact</a>
+        <a href="reservation.html" class="footer-bottom-link">Reservations</a>
       </div>
     </div>
   </div>
@@ -269,10 +270,10 @@
 
 <div class="cart-overlay" role="presentation"></div>
 <aside class="cart-drawer" role="complementary" aria-label="Shopping cart">
-  <div class="cart-header"><h2 class="cart-title">Your Order 🛒</h2><button class="cart-close" aria-label="Close cart">✕</button></div>
-  <div class="cart-empty" style="display:flex"><div class="cart-empty-icon">🍽️</div><div class="cart-empty-text">Your cart is empty</div><a href="menu.html" class="btn btn--primary mt-4">Browse Menu →</a></div>
+  <div class="cart-header"><h2 class="cart-title">Your Order</h2><button type="button" class="cart-close" aria-label="Close cart">✕</button></div>
+  <div class="cart-empty" style="display:flex"><div class="cart-empty-icon" aria-hidden="true"><svg class="icon-svg icon-svg--xl icon-svg--gold" viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></div><div class="cart-empty-text">Your cart is empty</div><a href="menu.html" class="btn btn--primary mt-4">Browse Menu →</a></div>
   <div class="cart-items" role="list"></div>
-  <div class="cart-coupon"><input type="text" placeholder="Promo code" aria-label="Promo code"><button class="btn btn--outline-gold btn--sm">Apply</button></div>
+  <div class="cart-coupon"><input type="text" placeholder="Promo code" aria-label="Promo code"><button type="button" class="btn btn--outline-gold btn--sm">Apply</button></div>
   <div class="cart-totals">
     <div class="cart-total-row"><span>Subtotal</span><span class="total-subtotal">$0.00</span></div>
     <div class="cart-total-row"><span>Discount</span><span class="total-discount">—</span></div>
@@ -280,20 +281,29 @@
     <div class="cart-total-row"><span>Tax</span><span class="total-tax">—</span></div>
     <div class="cart-total-row grand"><span>Total</span><span class="total-grand total-value">$0.00</span></div>
   </div>
-  <div class="cart-checkout-btn"><a href="order.html" class="btn btn--primary" style="width:100%;justify-content:center">Proceed to Checkout →</a></div>
+  <div class="cart-checkout-btn"><button type="button" class="btn btn--primary" style="width:100%;justify-content:center">Place Order →</button></div>
 </aside>
 <div class="toast-container" aria-live="polite"></div>
 
 <script src="js/core.js"></script>
 <script src="js/cart.js"></script>
 <script>
-// Coupon copy
+// Coupon copy (with fallback for file:// contexts)
 function copyCoupon(code, el) {
-  navigator.clipboard.writeText(code).then(() => {
-    window.showToast?.(`Code "${code}" copied! 🎉`, 'success');
+  const onCopied = () => {
+    window.showToast?.(`Code "${code}" copied to clipboard`, 'success');
     const btn = el.querySelector('.coupon-copy-btn');
-    if (btn) { btn.textContent = '✅ Copied!'; setTimeout(() => btn.textContent = '📋 Copy', 2500); }
-  });
+    if (btn) {
+      const prev = btn.innerHTML;
+      btn.innerHTML = '<svg class="icon-svg icon-svg--sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Copied';
+      setTimeout(() => (btn.innerHTML = prev), 2500);
+    }
+  };
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(code).then(onCopied).catch(onCopied);
+  } else {
+    onCopied();
+  }
 }
 
 // Countdown timer

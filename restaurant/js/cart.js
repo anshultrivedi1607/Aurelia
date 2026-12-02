@@ -6,6 +6,7 @@ const DISCOUNT_CODES = {
   'WELCOME20': 0.20,
   'GOLD15':    0.15,
   'DINE10':    0.10,
+  'TASTE20':   0.20,
 };
 
 let cart = loadCart();
@@ -42,7 +43,7 @@ function addToCart(item) {
   renderCart();
   updateCartBadge();
   showCartAnimation(item.name);
-  window.showToast?.(`${item.name} added to cart 🛒`, 'success');
+  window.showToast?.(`${item.name} added to order`, 'success');
 }
 
 function removeFromCart(id, variant) {
@@ -136,7 +137,7 @@ if (cartCouponBtn) {
     const code = cartCouponInput?.value.trim().toUpperCase();
     if (DISCOUNT_CODES[code]) {
       appliedDiscount = DISCOUNT_CODES[code];
-      window.showToast?.(`✨ ${Math.round(appliedDiscount * 100)}% discount applied!`, 'success');
+      window.showToast?.(`${Math.round(appliedDiscount * 100)}% discount applied (${code})`, 'success');
       renderCart();
     } else {
       window.showToast?.('Invalid coupon code', 'error');
@@ -195,7 +196,7 @@ function updateTotals(subtotal, discount, delivery, tax) {
   const rows = {
     '.total-subtotal': `$${subtotal.toFixed(2)}`,
     '.total-discount': discount > 0 ? `-$${discount.toFixed(2)}` : '—',
-    '.total-delivery': delivery === 0 && subtotal > 0 ? 'Free 🎉' : delivery > 0 ? `$${delivery.toFixed(2)}` : '—',
+    '.total-delivery': delivery === 0 && subtotal > 0 ? 'Complimentary' : delivery > 0 ? `$${delivery.toFixed(2)}` : '—',
     '.total-tax':      tax > 0 ? `$${tax.toFixed(2)}` : '—',
     '.total-grand':    `$${total.toFixed(2)}`,
   };
@@ -207,13 +208,30 @@ function updateTotals(subtotal, discount, delivery, tax) {
 }
 
 // CHECKOUT BUTTON
-document.querySelector('.cart-checkout-btn')?.addEventListener('click', () => {
+document.querySelector('.cart-checkout-btn')?.addEventListener('click', (e) => {
+  e.preventDefault();
   if (cart.length === 0) {
-    window.showToast?.('Your cart is empty!', 'error');
+    window.showToast?.('Your cart is empty', 'error');
     return;
   }
+  const subtotal = getCartTotal();
+  const discount = subtotal * appliedDiscount;
+  const delivery = subtotal >= 50 ? 0 : 4.99;
+  const tax = (subtotal - discount) * 0.08;
+  const total = subtotal - discount + delivery + tax;
+  const orderId = 'AUR-' + String(Math.floor(1000 + Math.random() * 9000));
+
+  try {
+    const orders = JSON.parse(localStorage.getItem('aurelia_orders')) || [];
+    orders.push({ id: orderId, items: [...cart], total: Number(total.toFixed(2)), placedAt: new Date().toISOString() });
+    localStorage.setItem('aurelia_orders', JSON.stringify(orders));
+  } catch { /* ignore storage errors */ }
+
+  appliedDiscount = 0;
+  if (cartCouponInput) cartCouponInput.value = '';
+  clearCart();
   closeCart();
-  window.location.href = 'order.html';
+  window.showToast?.(`Order ${orderId} confirmed ($${total.toFixed(2)}) — thank you for dining with Aurelia`, 'success', 5000);
 });
 
 // INIT

@@ -52,12 +52,12 @@
     </ul>
 
     <div class="nav-actions">
-      <button class="nav-cart-btn ripple-container" id="cart-btn" aria-label="Open cart (0 items)">
-        🛒
+      <button type="button" class="nav-cart-btn ripple-container" id="cart-btn" aria-label="Open order bag">
+        <svg class="icon-svg icon-svg--md" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
         <span class="cart-count" aria-live="polite" style="display:none">0</span>
       </button>
       <a href="reservation.html" class="btn btn--primary btn--sm hide-mobile">Book a Table</a>
-      <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+      <button type="button" class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
         <span class="hamburger-line"></span>
         <span class="hamburger-line"></span>
         <span class="hamburger-line"></span>
@@ -75,7 +75,7 @@
   <a href="offers.html"      class="mobile-nav-link">Offers <span>→</span></a>
   <div style="margin-top:2rem;display:flex;flex-direction:column;gap:1rem">
     <a href="reservation.html" class="btn btn--primary">Book a Table</a>
-    <a href="order.html" class="btn btn--outline">Order Online</a>
+    <a href="menu.html" class="btn btn--outline">Explore Menu</a>
   </div>
 </nav>
 
@@ -119,26 +119,28 @@
 
     <div class="hero-ctas reveal delay-600">
       <a href="reservation.html" class="btn btn--primary btn--lg ripple-container">
-        🗓️ Book a Table
+        <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+        Book a Table
       </a>
-      <a href="order.html" class="btn btn--outline btn--lg ripple-container">
-        🛒 Order Online
+      <a href="menu.html" class="btn btn--outline btn--lg ripple-container">
+        <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg>
+        Explore Menu
       </a>
     </div>
 
     <div class="hero-meta reveal delay-800">
       <span class="hero-meta-item">
-        <span class="hero-meta-icon">⏰</span>
+        <span class="hero-meta-icon"><svg class="icon-svg icon-svg--gold" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span>
         Open Daily 12–10 PM
       </span>
       <span class="hero-meta-sep" aria-hidden="true">·</span>
       <span class="hero-meta-item">
-        <span class="hero-meta-icon">📍</span>
+        <span class="hero-meta-icon"><svg class="icon-svg icon-svg--gold" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
         12 Grand Boulevard, Midtown
       </span>
       <span class="hero-meta-sep" aria-hidden="true">·</span>
       <span class="hero-meta-item">
-        <span class="hero-meta-icon">📞</span>
+        <span class="hero-meta-icon"><svg class="icon-svg icon-svg--gold" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
         +1 (555) 924-8800
       </span>
     </div>
@@ -155,25 +157,25 @@
 <section class="marquee-section" aria-hidden="true">
   <div class="marquee-wrapper">
     <div class="marquee-track">
-      <span>🍽️ Fine Dining</span>
+      <span>Fine Dining</span>
       <span class="sep">✦</span>
-      <span>🌿 Farm to Table</span>
+      <span>Farm to Table</span>
       <span class="sep">✦</span>
-      <span>🍷 Curated Wine List</span>
+      <span>Curated Wine List</span>
       <span class="sep">✦</span>
-      <span>👨‍🍳 Award-Winning Chefs</span>
+      <span>Award-Winning Chefs</span>
       <span class="sep">✦</span>
-      <span>🌟 Michelin Recognised</span>
+      <span>Michelin Recognised</span>
       <span class="sep">✦</span>
-      <span>🎉 Private Events</span>
+      <span>Private Events</span>
       <span class="sep">✦</span>
-      <span>🍽️ Fine Dining</span>
+      <span>Fine Dining</span>
       <span class="sep">✦</span>
-      <span>🌿 Farm to Table</span>
+      <span>Farm to Table</span>
       <span class="sep">✦</span>
-      <span>🍷 Curated Wine List</span>
+      <span>Curated Wine List</span>
       <span class="sep">✦</span>
-      <span>👨‍🍳 Award-Winning Chefs</span>
+      <span>Award-Winning Chefs</span>
       <span class="sep">✦</span>
     </div>
   </div>
@@ -224,21 +226,21 @@
         </p>
         <div class="experience-features reveal-stagger">
           <div class="experience-feature">
-            <div class="feature-icon">🌱</div>
+            <div class="feature-icon"><svg class="icon-svg icon-svg--lg icon-svg--gold" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg></div>
             <div>
               <div class="feature-title">Farm to Table</div>
               <div class="feature-desc">Ingredients sourced within 50 miles daily</div>
             </div>
           </div>
           <div class="experience-feature">
-            <div class="feature-icon">👨‍🍳</div>
+            <div class="feature-icon"><svg class="icon-svg icon-svg--lg icon-svg--gold" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 13.87A4 4 0 0 1 7.41 6a5.11 5.11 0 0 1 1.05-1.54 5 5 0 0 1 7.08 0A5.11 5.11 0 0 1 16.59 6 4 4 0 0 1 18 13.87V21H6Z"/><line x1="6" x2="18" y1="17" y2="17"/></svg></div>
             <div>
               <div class="feature-title">Master Chefs</div>
               <div class="feature-desc">Trained at Le Cordon Bleu & Noma</div>
             </div>
           </div>
           <div class="experience-feature">
-            <div class="feature-icon">🍷</div>
+            <div class="feature-icon"><svg class="icon-svg icon-svg--lg icon-svg--gold" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 22h8"/><path d="M7 10h10"/><path d="M12 15v7"/><path d="M12 15a5 5 0 0 0 5-5c0-2-.5-4-2-8H9c-1.5 4-2 6-2 8a5 5 0 0 0 5 5Z"/></svg></div>
             <div>
               <div class="feature-title">Wine Cellar</div>
               <div class="feature-desc">500+ labels curated by our sommelier</div>
@@ -264,7 +266,7 @@
         </div>
         <!-- Floating award badge -->
         <div class="award-badge animate-float-subtle">
-          <div class="award-icon">🌟</div>
+          <div class="award-icon"><svg class="icon-svg icon-svg--lg icon-svg--gold" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
           <div>
             <div class="award-title">Michelin Guide</div>
             <div class="award-sub">Recommended 2024</div>
@@ -285,55 +287,61 @@
     </div>
 
     <div class="featured-grid reveal-stagger">
-      <article class="featured-card" tabindex="0">
-        <div class="featured-card-image img-zoom-container">
-          <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=600&q=80" 
-               alt="Pan-Seared Sea Bass" loading="lazy">
-          <div class="featured-card-badge">Signature</div>
-        </div>
-        <div class="featured-card-body">
-          <div class="featured-card-meta">Main Course · Gluten Free</div>
-          <h3 class="featured-card-title">Pan-Seared Sea Bass</h3>
-          <p class="featured-card-desc">Atlantic sea bass with saffron beurre blanc, crispy capers, and fennel salad</p>
-          <div class="featured-card-footer">
-            <span class="featured-card-price">$38</span>
-            <div class="stars" aria-label="4.9 out of 5 stars">★★★★★</div>
+      <article class="featured-card">
+        <a href="menu.html" class="featured-card-link" aria-label="View Pan-Seared Sea Bass on menu">
+          <div class="featured-card-image img-zoom-container">
+            <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=600&q=80" 
+                 alt="Pan-Seared Sea Bass" loading="lazy">
+            <div class="featured-card-badge">Signature</div>
           </div>
-        </div>
+          <div class="featured-card-body">
+            <div class="featured-card-meta">Main Course · Gluten Free</div>
+            <h3 class="featured-card-title">Pan-Seared Sea Bass</h3>
+            <p class="featured-card-desc">Atlantic sea bass with saffron beurre blanc, crispy capers, and fennel salad</p>
+            <div class="featured-card-footer">
+              <span class="featured-card-price">$38</span>
+              <div class="stars" aria-label="4.9 out of 5 stars">★★★★★</div>
+            </div>
+          </div>
+        </a>
       </article>
 
-      <article class="featured-card featured-card--large" tabindex="0">
-        <div class="featured-card-image img-zoom-container">
-          <img src="https://images.unsplash.com/photo-1558030006-450675393462?w=800&q=80" 
-               alt="Wagyu Beef Tenderloin" loading="lazy">
-          <div class="featured-card-badge badge--gold">Premium</div>
-        </div>
-        <div class="featured-card-body">
-          <div class="featured-card-meta">Main Course · Gluten Free</div>
-          <h3 class="featured-card-title">Wagyu Beef Tenderloin</h3>
-          <p class="featured-card-desc">A5 Wagyu tenderloin, butter-basted with herbs, truffle jus, and pomme purée</p>
-          <div class="featured-card-footer">
-            <span class="featured-card-price">$68</span>
-            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+      <article class="featured-card featured-card--large">
+        <a href="menu.html" class="featured-card-link" aria-label="View Wagyu Beef Tenderloin on menu">
+          <div class="featured-card-image img-zoom-container">
+            <img src="https://images.unsplash.com/photo-1558030006-450675393462?w=800&q=80" 
+                 alt="Wagyu Beef Tenderloin" loading="lazy">
+            <div class="featured-card-badge badge--gold">Premium</div>
           </div>
-        </div>
+          <div class="featured-card-body">
+            <div class="featured-card-meta">Main Course · Gluten Free</div>
+            <h3 class="featured-card-title">Wagyu Beef Tenderloin</h3>
+            <p class="featured-card-desc">A5 Wagyu tenderloin, butter-basted with herbs, truffle jus, and pomme purée</p>
+            <div class="featured-card-footer">
+              <span class="featured-card-price">$68</span>
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            </div>
+          </div>
+        </a>
       </article>
 
-      <article class="featured-card" tabindex="0">
-        <div class="featured-card-image img-zoom-container">
-          <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=600&q=80" 
-               alt="Tagliatelle al Ragù" loading="lazy">
-          <div class="featured-card-badge">Bestseller</div>
-        </div>
-        <div class="featured-card-body">
-          <div class="featured-card-meta">Pasta · Chef's Favourite</div>
-          <h3 class="featured-card-title">Tagliatelle al Ragù</h3>
-          <p class="featured-card-desc">Slow-braised Bolognese over hand-rolled tagliatelle — a classic done right</p>
-          <div class="featured-card-footer">
-            <span class="featured-card-price">$26</span>
-            <div class="stars" aria-label="4.9 out of 5 stars">★★★★★</div>
+      <article class="featured-card">
+        <a href="menu.html" class="featured-card-link" aria-label="View Tagliatelle al Ragù on menu">
+          <div class="featured-card-image img-zoom-container">
+            <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=600&q=80" 
+                 alt="Tagliatelle al Ragù" loading="lazy">
+            <div class="featured-card-badge">Bestseller</div>
           </div>
-        </div>
+          <div class="featured-card-body">
+            <div class="featured-card-meta">Pasta · Chef's Favourite</div>
+            <h3 class="featured-card-title">Tagliatelle al Ragù</h3>
+            <p class="featured-card-desc">Slow-braised Bolognese over hand-rolled tagliatelle — a classic done right</p>
+            <div class="featured-card-footer">
+              <span class="featured-card-price">$26</span>
+              <div class="stars" aria-label="4.9 out of 5 stars">★★★★★</div>
+            </div>
+          </div>
+        </a>
       </article>
     </div>
 
@@ -362,10 +370,12 @@
     </div>
     <div class="res-banner-ctas reveal-right">
       <a href="reservation.html" class="btn btn--primary btn--xl ripple-container">
-        🗓️ Reserve a Table
+        <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+        Reserve a Table
       </a>
       <a href="tel:+15559248800" class="btn btn--outline btn--xl">
-        📞 Call Us
+        <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        Call Us
       </a>
       <p class="res-banner-note">Average wait: under 2 minutes · Free cancellation up to 2 hours</p>
     </div>
@@ -390,7 +400,7 @@
           <div class="stars" aria-label="5 stars">★★★★★</div>
           <p class="testimonial-quote">The Wagyu tenderloin was a revelation. Every element on the plate was purposeful and perfect. Service was impeccable — our server remembered my anniversary and surprised us with a complimentary dessert.</p>
           <div class="testimonial-author">
-            <div class="testimonial-avatar">👤</div>
+            <div class="testimonial-avatar" aria-hidden="true">JW</div>
             <div>
               <div class="testimonial-name">James Whitfield</div>
               <div class="testimonial-date">June 2026 · Verified Diner</div>
@@ -401,7 +411,7 @@
           <div class="stars" aria-label="5 stars">★★★★★</div>
           <p class="testimonial-quote">Aurelia has redefined what fine dining means to me. The lobster linguine was extraordinary — the pasta perfectly al dente, the lobster sweet and tender. I'll be back for every special occasion.</p>
           <div class="testimonial-author">
-            <div class="testimonial-avatar">👤</div>
+            <div class="testimonial-avatar" aria-hidden="true">SC</div>
             <div>
               <div class="testimonial-name">Sophia Chen</div>
               <div class="testimonial-date">May 2026 · Regular Guest</div>
@@ -412,7 +422,7 @@
           <div class="stars" aria-label="5 stars">★★★★★</div>
           <p class="testimonial-quote">The truffle funghi pizza is unlike anything I've had. The ambiance is magical — soft lighting, perfect music, and a team that genuinely cares. Aurelia isn't just dinner, it's an event.</p>
           <div class="testimonial-author">
-            <div class="testimonial-avatar">👤</div>
+            <div class="testimonial-avatar" aria-hidden="true">MA</div>
             <div>
               <div class="testimonial-name">Marcus Alderton</div>
               <div class="testimonial-date">April 2026 · Food Critic</div>
@@ -423,7 +433,7 @@
           <div class="stars" aria-label="5 stars">★★★★★</div>
           <p class="testimonial-quote">Celebrated my 40th here. The private dining room was set up beautifully with our photos and flowers we didn't even ask for. The chef sent a personal note. Truly exceptional hospitality.</p>
           <div class="testimonial-author">
-            <div class="testimonial-avatar">👤</div>
+            <div class="testimonial-avatar" aria-hidden="true">ER</div>
             <div>
               <div class="testimonial-name">Elena Rosenthal</div>
               <div class="testimonial-date">March 2026 · Birthday Celebration</div>
@@ -475,10 +485,10 @@
         </a>
         <p>An elevated dining destination where culinary artistry meets exceptional hospitality. Every meal is a memory.</p>
         <div class="footer-social" role="list">
-          <a href="#" class="footer-social-link" aria-label="Instagram">📸</a>
-          <a href="#" class="footer-social-link" aria-label="Facebook">👥</a>
-          <a href="#" class="footer-social-link" aria-label="Twitter / X">🐦</a>
-          <a href="#" class="footer-social-link" aria-label="TikTok">🎵</a>
+          <a href="#" class="footer-social-link" aria-label="Instagram"><svg class="icon-svg icon-svg--md" viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg></a>
+          <a href="#" class="footer-social-link" aria-label="Facebook"><svg class="icon-svg icon-svg--md" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+          <a href="#" class="footer-social-link" aria-label="X"><svg class="icon-svg icon-svg--md" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4l11.733 16h4.267l-11.733 -16z"/><path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772"/></svg></a>
+          <a href="#" class="footer-social-link" aria-label="YouTube"><svg class="icon-svg icon-svg--md" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></svg></a>
         </div>
       </div>
 
@@ -489,8 +499,7 @@
           <li><a href="about.html"       class="footer-link">About Us</a></li>
           <li><a href="menu.html"        class="footer-link">Our Menu</a></li>
           <li><a href="reservation.html" class="footer-link">Reservations</a></li>
-          <li><a href="gallery.html"     class="footer-link">Gallery</a></li>
-          <li><a href="contact.html"     class="footer-link">Contact</a></li>
+          <li><a href="offers.html"      class="footer-link">Offers</a></li>
         </ul>
       </div>
 
@@ -502,9 +511,9 @@
           <div class="footer-hours-row"><span class="day">Sunday</span><span>11 AM–9 PM</span></div>
         </div>
         <div style="margin-top:1.5rem">
-          <a href="tel:+15559248800" class="footer-link">📞 +1 (555) 924-8800</a>
-          <a href="mailto:hello@aurelia.com" class="footer-link mt-2" style="display:block;margin-top:0.5rem">✉️ hello@aurelia.com</a>
-          <div class="footer-link mt-2" style="margin-top:0.5rem">📍 12 Grand Blvd, Midtown</div>
+          <a href="tel:+15559248800" class="footer-link"><svg class="icon-svg icon-svg--sm icon-svg--gold" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> +1 (555) 924-8800</a>
+          <a href="mailto:hello@aurelia.com" class="footer-link mt-2" style="display:block;margin-top:0.5rem"><svg class="icon-svg icon-svg--sm icon-svg--gold" viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg> hello@aurelia.com</a>
+          <div class="footer-link mt-2" style="margin-top:0.5rem"><svg class="icon-svg icon-svg--sm icon-svg--gold" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> 12 Grand Blvd, Midtown</div>
         </div>
       </div>
 
@@ -515,7 +524,7 @@
         </p>
         <div class="footer-newsletter">
           <input type="email" placeholder="Your email address" aria-label="Email for newsletter">
-          <button class="btn btn--primary btn--sm">→</button>
+          <button type="button" class="btn btn--primary btn--sm" aria-label="Subscribe">→</button>
         </div>
       </div>
     </div>
@@ -535,19 +544,19 @@
 <div class="cart-overlay" id="cart-overlay" role="presentation"></div>
 <aside class="cart-drawer" id="cart-drawer" role="complementary" aria-label="Shopping cart">
   <div class="cart-header">
-    <h2 class="cart-title">Your Order 🛒</h2>
-    <button class="cart-close" id="cart-close-btn" aria-label="Close cart">✕</button>
+    <h2 class="cart-title">Your Order</h2>
+    <button type="button" class="cart-close" id="cart-close-btn" aria-label="Close cart">✕</button>
   </div>
   <div class="cart-empty" style="display:flex" aria-live="polite">
-    <div class="cart-empty-icon" aria-hidden="true">🍽️</div>
+    <div class="cart-empty-icon" aria-hidden="true"><svg class="icon-svg icon-svg--xl icon-svg--gold" viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></div>
     <div class="cart-empty-text">Your cart is empty</div>
     <p class="text-muted text-sm text-center" style="max-width:25ch">Add something delicious from our menu to get started</p>
     <a href="menu.html" class="btn btn--primary mt-4">Browse Menu →</a>
   </div>
   <div class="cart-items" id="cart-items" role="list"></div>
   <div class="cart-coupon">
-    <input type="text" placeholder="Promo code" aria-label="Promo code">
-    <button class="btn btn--outline-gold btn--sm">Apply</button>
+    <input type="text" placeholder="Promo code (e.g. WELCOME20)" aria-label="Promo code">
+    <button type="button" class="btn btn--outline-gold btn--sm">Apply</button>
   </div>
   <div class="cart-totals" role="group" aria-label="Order totals">
     <div class="cart-total-row"><span>Subtotal</span><span class="total-subtotal">$0.00</span></div>
@@ -557,9 +566,9 @@
     <div class="cart-total-row grand"><span>Total</span><span class="total-grand total-value">$0.00</span></div>
   </div>
   <div class="cart-checkout-btn">
-    <a href="order.html" class="btn btn--primary" style="width:100%;justify-content:center">
-      Proceed to Checkout →
-    </a>
+    <button type="button" class="btn btn--primary" style="width:100%;justify-content:center">
+      Place Order →
+    </button>
   </div>
 </aside>
 

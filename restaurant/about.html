@@ -28,9 +28,9 @@
       <li><a href="offers.html" class="nav-link">Offers</a></li>
     </ul>
     <div class="nav-actions">
-      <button class="nav-cart-btn ripple-container" aria-label="Open cart">🛒<span class="cart-count" style="display:none">0</span></button>
+      <button type="button" class="nav-cart-btn ripple-container" aria-label="Open order bag"><svg class="icon-svg icon-svg--md" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg><span class="cart-count" style="display:none">0</span></button>
       <a href="reservation.html" class="btn btn--primary btn--sm hide-mobile">Book a Table</a>
-      <button class="hamburger" id="hamburger" aria-label="Toggle navigation"><span class="hamburger-line"></span><span class="hamburger-line"></span><span class="hamburger-line"></span></button>
+      <button type="button" class="hamburger" id="hamburger" aria-label="Toggle navigation"><span class="hamburger-line"></span><span class="hamburger-line"></span><span class="hamburger-line"></span></button>
     </div>
   </nav>
 </header>
@@ -39,6 +39,7 @@
   <a href="about.html" class="mobile-nav-link">About <span>→</span></a>
   <a href="menu.html" class="mobile-nav-link">Menu <span>→</span></a>
   <a href="reservation.html" class="mobile-nav-link">Reserve <span>→</span></a>
+  <a href="offers.html" class="mobile-nav-link">Offers <span>→</span></a>
 </nav>
 
 <main>
@@ -172,7 +173,7 @@
     <div class="chef-grid reveal-stagger">
       <div class="chef-card">
         <div class="chef-card-image">
-          <img src="https://images.unsplash.com/photo-1583394293214-f15b67b1c83d?w=400&q=80" alt="Chef Marco Aureli" loading="lazy">
+          <img src="https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?w=600&q=80" alt="Chef Marco Aureli" loading="lazy">
         </div>
         <div class="chef-card-body">
           <div class="chef-role">Founder & Executive Chef</div>
@@ -215,22 +216,22 @@
     </div>
     <div class="awards-grid reveal-stagger">
       <div class="award-card">
-        <div class="award-card-icon">🌟</div>
+        <div class="award-card-icon"><svg class="icon-svg icon-svg--xl icon-svg--gold" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
         <div class="award-card-name">Michelin Guide</div>
         <div class="award-card-year">2016, 2018, 2020, 2022, 2024</div>
       </div>
       <div class="award-card">
-        <div class="award-card-icon">🏆</div>
+        <div class="award-card-icon"><svg class="icon-svg icon-svg--xl icon-svg--gold" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg></div>
         <div class="award-card-name">James Beard Nominee</div>
         <div class="award-card-year">2004, 2008, 2012</div>
       </div>
       <div class="award-card">
-        <div class="award-card-icon">📰</div>
+        <div class="award-card-icon"><svg class="icon-svg icon-svg--xl icon-svg--gold" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg></div>
         <div class="award-card-name">Zagat Top 10</div>
         <div class="award-card-year">Every year since 2003</div>
       </div>
       <div class="award-card">
-        <div class="award-card-icon">🍷</div>
+        <div class="award-card-icon"><svg class="icon-svg icon-svg--xl icon-svg--gold" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 22h8"/><path d="M7 10h10"/><path d="M12 15v7"/><path d="M12 15a5 5 0 0 0 5-5c0-2-.5-4-2-8H9c-1.5 4-2 6-2 8a5 5 0 0 0 5 5Z"/></svg></div>
         <div class="award-card-name">Wine Spectator Award</div>
         <div class="award-card-year">Best of Award of Excellence 2019–2024</div>
       </div>
@@ -266,10 +267,10 @@
         <a href="index.html" class="nav-logo"><div class="nav-logo-mark">A</div><div class="nav-logo-text">Aurelia <span>Fine Dining</span></div></a>
         <p>An elevated dining destination where culinary artistry meets exceptional hospitality.</p>
         <div class="footer-social">
-          <a href="#" class="footer-social-link" aria-label="Instagram">📸</a>
-          <a href="#" class="footer-social-link" aria-label="Facebook">👥</a>
-          <a href="#" class="footer-social-link" aria-label="Twitter">🐦</a>
-          <a href="#" class="footer-social-link" aria-label="TikTok">🎵</a>
+          <a href="#" class="footer-social-link" aria-label="Instagram"><svg class="icon-svg icon-svg--md" viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg></a>
+          <a href="#" class="footer-social-link" aria-label="Facebook"><svg class="icon-svg icon-svg--md" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+          <a href="#" class="footer-social-link" aria-label="X"><svg class="icon-svg icon-svg--md" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4l11.733 16h4.267l-11.733 -16z"/><path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772"/></svg></a>
+          <a href="#" class="footer-social-link" aria-label="YouTube"><svg class="icon-svg icon-svg--md" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></svg></a>
         </div>
       </div>
       <div>
@@ -279,6 +280,7 @@
           <li><a href="about.html" class="footer-link">About Us</a></li>
           <li><a href="menu.html" class="footer-link">Our Menu</a></li>
           <li><a href="reservation.html" class="footer-link">Reservations</a></li>
+          <li><a href="offers.html" class="footer-link">Offers</a></li>
         </ul>
       </div>
       <div>
@@ -294,7 +296,7 @@
         <p class="footer-link" style="color:var(--text-muted);font-size:var(--text-sm);margin-bottom:1rem">Seasonal menus and exclusive offers.</p>
         <div class="footer-newsletter">
           <input type="email" placeholder="Your email" aria-label="Email for newsletter">
-          <button class="btn btn--primary btn--sm">→</button>
+          <button type="button" class="btn btn--primary btn--sm" aria-label="Subscribe">→</button>
         </div>
       </div>
     </div>
@@ -310,10 +312,10 @@
 
 <div class="cart-overlay" role="presentation"></div>
 <aside class="cart-drawer" role="complementary" aria-label="Shopping cart">
-  <div class="cart-header"><h2 class="cart-title">Your Order 🛒</h2><button class="cart-close" aria-label="Close cart">✕</button></div>
-  <div class="cart-empty" style="display:flex"><div class="cart-empty-icon">🍽️</div><div class="cart-empty-text">Your cart is empty</div><a href="menu.html" class="btn btn--primary mt-4">Browse Menu →</a></div>
+  <div class="cart-header"><h2 class="cart-title">Your Order</h2><button type="button" class="cart-close" aria-label="Close cart">✕</button></div>
+  <div class="cart-empty" style="display:flex"><div class="cart-empty-icon" aria-hidden="true"><svg class="icon-svg icon-svg--xl icon-svg--gold" viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></div><div class="cart-empty-text">Your cart is empty</div><a href="menu.html" class="btn btn--primary mt-4">Browse Menu →</a></div>
   <div class="cart-items" role="list"></div>
-  <div class="cart-coupon"><input type="text" placeholder="Promo code" aria-label="Promo code"><button class="btn btn--outline-gold btn--sm">Apply</button></div>
+  <div class="cart-coupon"><input type="text" placeholder="Promo code" aria-label="Promo code"><button type="button" class="btn btn--outline-gold btn--sm">Apply</button></div>
   <div class="cart-totals">
     <div class="cart-total-row"><span>Subtotal</span><span class="total-subtotal">$0.00</span></div>
     <div class="cart-total-row"><span>Discount</span><span class="total-discount">—</span></div>
@@ -321,7 +323,7 @@
     <div class="cart-total-row"><span>Tax</span><span class="total-tax">—</span></div>
     <div class="cart-total-row grand"><span>Total</span><span class="total-grand total-value">$0.00</span></div>
   </div>
-  <div class="cart-checkout-btn"><a href="order.html" class="btn btn--primary" style="width:100%;justify-content:center">Proceed to Checkout →</a></div>
+  <div class="cart-checkout-btn"><button type="button" class="btn btn--primary" style="width:100%;justify-content:center">Place Order →</button></div>
 </aside>
 <div class="toast-container" aria-live="polite"></div>
 

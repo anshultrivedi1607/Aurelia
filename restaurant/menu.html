@@ -32,9 +32,9 @@
       <li><a href="offers.html"      class="nav-link">Offers</a></li>
     </ul>
     <div class="nav-actions">
-      <button class="nav-cart-btn ripple-container" aria-label="Open cart"><span>🛒</span><span class="cart-count" style="display:none">0</span></button>
+      <button type="button" class="nav-cart-btn ripple-container" aria-label="Open order bag"><svg class="icon-svg icon-svg--md" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg><span class="cart-count" style="display:none">0</span></button>
       <a href="reservation.html" class="btn btn--primary btn--sm hide-mobile">Book a Table</a>
-      <button class="hamburger" id="hamburger" aria-label="Toggle navigation"><span class="hamburger-line"></span><span class="hamburger-line"></span><span class="hamburger-line"></span></button>
+      <button type="button" class="hamburger" id="hamburger" aria-label="Toggle navigation"><span class="hamburger-line"></span><span class="hamburger-line"></span><span class="hamburger-line"></span></button>
     </div>
   </nav>
 </header>
@@ -67,39 +67,23 @@
       <!-- Category Tabs -->
       <div class="menu-controls-row">
         <div class="category-tabs" role="tablist" aria-label="Menu categories">
-          <button class="category-tab active" data-cat="all" role="tab" aria-selected="true">
-            <span class="category-tab-icon">🍽️</span> All
-          </button>
-          <button class="category-tab" data-cat="starters" role="tab" aria-selected="false">
-            <span class="category-tab-icon">🥗</span> Starters
-          </button>
-          <button class="category-tab" data-cat="mains" role="tab" aria-selected="false">
-            <span class="category-tab-icon">🥩</span> Mains
-          </button>
-          <button class="category-tab" data-cat="pizza" role="tab" aria-selected="false">
-            <span class="category-tab-icon">🍕</span> Pizza
-          </button>
-          <button class="category-tab" data-cat="burgers" role="tab" aria-selected="false">
-            <span class="category-tab-icon">🍔</span> Burgers
-          </button>
-          <button class="category-tab" data-cat="pasta" role="tab" aria-selected="false">
-            <span class="category-tab-icon">🍝</span> Pasta
-          </button>
-          <button class="category-tab" data-cat="desserts" role="tab" aria-selected="false">
-            <span class="category-tab-icon">🍮</span> Desserts
-          </button>
-          <button class="category-tab" data-cat="drinks" role="tab" aria-selected="false">
-            <span class="category-tab-icon">🍹</span> Drinks
-          </button>
+          <button type="button" class="category-tab active" data-cat="all" role="tab" aria-selected="true">All</button>
+          <button type="button" class="category-tab" data-cat="starters" role="tab" aria-selected="false">Starters</button>
+          <button type="button" class="category-tab" data-cat="mains" role="tab" aria-selected="false">Mains</button>
+          <button type="button" class="category-tab" data-cat="pizza" role="tab" aria-selected="false">Pizza</button>
+          <button type="button" class="category-tab" data-cat="burgers" role="tab" aria-selected="false">Burgers</button>
+          <button type="button" class="category-tab" data-cat="pasta" role="tab" aria-selected="false">Pasta</button>
+          <button type="button" class="category-tab" data-cat="desserts" role="tab" aria-selected="false">Desserts</button>
+          <button type="button" class="category-tab" data-cat="drinks" role="tab" aria-selected="false">Drinks</button>
         </div>
 
-        <div style="display:flex;align-items:center;gap:var(--sp-3);flex-shrink:0">
-          <div class="search-bar" style="min-width:240px">
-            <span class="search-bar-icon" aria-hidden="true">🔍</span>
+        <div class="menu-search-sort">
+          <div class="search-bar">
+            <span class="search-bar-icon" aria-hidden="true"><svg class="icon-svg icon-svg--sm" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></span>
             <input type="search" id="menu-search" placeholder="Search dishes, ingredients…" 
                    aria-label="Search menu items" autocomplete="off">
           </div>
-          <select id="menu-sort" class="form-select" style="width:auto;min-width:140px;padding:0.65rem 2.5rem 0.65rem 1rem" aria-label="Sort menu items">
+          <select id="menu-sort" class="form-select" aria-label="Sort menu items">
             <option value="popular">Most Popular</option>
             <option value="rating">Top Rated</option>
             <option value="price-asc">Price: Low–High</option>
@@ -113,12 +97,12 @@
       <div class="menu-controls-row">
         <div class="menu-filters-row">
           <span class="menu-filters-label">Filter:</span>
-          <button class="filter-chip" data-filter="vegetarian" aria-pressed="false">🌿 Vegetarian</button>
-          <button class="filter-chip" data-filter="vegan" aria-pressed="false">🌱 Vegan</button>
-          <button class="filter-chip" data-filter="gluten-free" aria-pressed="false">GF Gluten Free</button>
-          <button class="filter-chip" data-filter="spicy" aria-pressed="false">🌶 Spicy</button>
-          <button class="filter-chip" data-filter="chef-recommended" aria-pressed="false">👨‍🍳 Chef Pick</button>
-          <button class="filter-chip" data-filter="popular" aria-pressed="false">🔥 Popular</button>
+          <button type="button" class="filter-chip" data-filter="vegetarian" aria-pressed="false">Vegetarian</button>
+          <button type="button" class="filter-chip" data-filter="vegan" aria-pressed="false">Vegan</button>
+          <button type="button" class="filter-chip" data-filter="gluten-free" aria-pressed="false">Gluten Free</button>
+          <button type="button" class="filter-chip" data-filter="spicy" aria-pressed="false">Spicy</button>
+          <button type="button" class="filter-chip" data-filter="chef-recommended" aria-pressed="false">Chef Pick</button>
+          <button type="button" class="filter-chip" data-filter="popular" aria-pressed="false">Popular</button>
         </div>
         <div class="text-muted text-sm" id="result-count" aria-live="polite">— items</div>
       </div>
@@ -184,30 +168,46 @@
 
       <div class="modal-footer">
         <div class="modal-price" id="modal-price"></div>
-        <button id="modal-add-btn" class="btn btn--primary btn--lg ripple-container" aria-label="Add to cart">
-          🛒 Add to Cart
+        <button type="button" id="modal-add-btn" class="btn btn--primary btn--lg ripple-container" aria-label="Add to order">
+          <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          Add to Order
         </button>
       </div>
     </div>
   </div>
 </div>
 
+<!-- FOOTER -->
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-bottom" style="padding-top:var(--sp-6)">
+      <p class="footer-bottom-text">© 2026 Aurelia Fine Dining. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="index.html" class="footer-bottom-link">Home</a>
+        <a href="about.html" class="footer-bottom-link">About</a>
+        <a href="reservation.html" class="footer-bottom-link">Reservations</a>
+        <a href="offers.html" class="footer-bottom-link">Offers</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
 <!-- CART -->
 <div class="cart-overlay" role="presentation"></div>
 <aside class="cart-drawer" role="complementary" aria-label="Shopping cart">
   <div class="cart-header">
-    <h2 class="cart-title">Your Order 🛒</h2>
-    <button class="cart-close" aria-label="Close cart">✕</button>
+    <h2 class="cart-title">Your Order</h2>
+    <button type="button" class="cart-close" aria-label="Close cart">✕</button>
   </div>
   <div class="cart-empty" style="display:flex">
-    <div class="cart-empty-icon">🍽️</div>
+    <div class="cart-empty-icon" aria-hidden="true"><svg class="icon-svg icon-svg--xl icon-svg--gold" viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></div>
     <div class="cart-empty-text">Your cart is empty</div>
     <p class="text-muted text-sm text-center" style="max-width:25ch">Select a dish from the menu to get started</p>
   </div>
   <div class="cart-items" role="list"></div>
   <div class="cart-coupon">
     <input type="text" placeholder="Promo code (try GOLD15)" aria-label="Promo code">
-    <button class="btn btn--outline-gold btn--sm">Apply</button>
+    <button type="button" class="btn btn--outline-gold btn--sm">Apply</button>
   </div>
   <div class="cart-totals">
     <div class="cart-total-row"><span>Subtotal</span><span class="total-subtotal">$0.00</span></div>
@@ -217,7 +217,7 @@
     <div class="cart-total-row grand"><span>Total</span><span class="total-grand total-value">$0.00</span></div>
   </div>
   <div class="cart-checkout-btn">
-    <a href="order.html" class="btn btn--primary" style="width:100%;justify-content:center">Proceed to Checkout →</a>
+    <button type="button" class="btn btn--primary" style="width:100%;justify-content:center">Place Order →</button>
   </div>
 </aside>
 
